@@ -68,7 +68,7 @@ const GLYPH = {
   business: '<path d="M4.5 10v10h15V10M3 4h18l-1.3 6H4.3z"/><path d="M9.5 20v-5h5v5"/>',
   'night-owls': '<path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.4 6.4 0 0 0 10 10z"/><path d="M17 3.2l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>',
   denver: '<path d="M2 20l6.5-11 4 6.5 2.5-4L22 20z"/><path d="M7 11.5l1.5-2.5 1.6 2.6"/>',
-  creators: '<path d="M12 3.2a8.8 8.8 0 0 0 0 17.6c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.8 0-1 .8-1.7 1.8-1.7h2.2a4 4 0 0 0 4-4c0-4.2-3.9-7.4-8.8-7.4z"/><circle cx="7.8" cy="11" r="1"/><circle cx="10.5" cy="7.3" r="1"/><circle cx="15" cy="7.5" r="1"/>',
+  makers: '<path d="M12 3.2a8.8 8.8 0 0 0 0 17.6c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.8 0-1 .8-1.7 1.8-1.7h2.2a4 4 0 0 0 4-4c0-4.2-3.9-7.4-8.8-7.4z"/><circle cx="7.8" cy="11" r="1"/><circle cx="10.5" cy="7.3" r="1"/><circle cx="15" cy="7.5" r="1"/>',
   banquet: '<path d="M2.5 12h19M5 12v8M19 12v8M8 16h8"/><circle cx="7" cy="7" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="7" r="2"/>',
   constellation: '<path d="M4 17l5-6 5 3 6-9"/><circle cx="4" cy="17" r="1.6"/><circle cx="9" cy="11" r="1.6"/><circle cx="14" cy="14" r="1.6"/><circle cx="20" cy="5" r="1.6"/>',
   topic: '<path d="M4 5h16v11H10l-5 4V16H4z"/><path d="M8 9.5h8M8 12.5h5"/>',

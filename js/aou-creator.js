@@ -1,9 +1,9 @@
-/* allofus.one · CREATOR TIPS + SOCIAL FEEDS + CONNECTED TOOLS (v28, Oct 24 2026) · behind CONFIG.CREATOR_TOOLS
-   Zach's model ("Creator Payouts & Tip Model v1"): creators keep 100%. allofus never touches creator money:
-   a creator links their own payment handles and a Tip tap opens that app. Tipping allofus is a separate line that
+/* allofus.one · MAKER TIPS + SOCIAL FEEDS + CONNECTED TOOLS (v28, Oct 24 2026) · behind CONFIG.CREATOR_TOOLS
+   Zach's model ("Maker Payouts & Tip Model v1"): makers keep 100%. allofus never touches maker money:
+   a maker links their own payment handles and a Tip tap opens that app. Tipping allofus is a separate line that
    starts at $0, is never pre-picked, and unlocks nothing. Server side: supabase/_parts/v28-creator.sql.
    1. mountProfile(body, prof, F3)   payout card + tip sheet + "From my channels" on /?u=<name>
-   2. creatorView(body, F3)          /?v=creator · creator setup: terms, handles (48 h wait on changes), feeds, stats, admin queue
+   2. creatorView(body, F3)          /?v=creator · maker setup: terms, handles (48 h wait on changes), feeds, stats, admin queue
    3. supportView(body, F3)          /?v=support · optional tip to allofus (card via Authorize.net Accept Hosted, Venmo Business, PayPal)
    4. mountGrowTools(host, F3)       Grow your business → Connected tools per Brand page (AI Speed to Leads, CommercePlugs, webhooks)
    Embeds load only when tapped (no third-party requests until the viewer asks). Outbound links are rel="noopener". */
@@ -120,18 +120,18 @@ export async function mountProfile(body, prof, F3) {
   const [cardR, feedR] = await Promise.all([F3.sb.rpc('creator_card', { p_user: prof.id }).then(r => r, () => ({})), F3.sb.rpc('creator_feed', { p_user: prof.id, p_limit: 12 }).then(r => r, () => ({}))]);
   if (!body.isConnected) return;
   const card = cardR && cardR.data; const items = (feedR && Array.isArray(feedR.data)) ? feedR.data : [];
-  const name = prof.name || prof.username || 'this creator';
+  const name = prof.name || prof.username || 'this maker';
   const host = document.createElement('div'); host.id = 'cr-slot';
   if (card && card.handles && card.handles.length) {
     host.innerHTML = `<div class="cr-card" aria-label="Tip ${esc(name)}"><span class="cr-100">100% goes to ${esc(name)}</span><h3>💸 Tip ${esc(name)}</h3>${card.headline ? `<p>${esc(card.headline)}</p>` : ''}<p class="cr-note" style="margin:0 0 8px">Your money goes straight to them in the app you pick. allofus never touches it.</p>
       <div class="cr-apps">${card.handles.map(h => { const a = APPS[h.kind] || { name: h.kind, color: '#334155' }; return `<button type="button" class="cr-app" style="--c:${a.color}" data-tip="${esc(h.kind)}">${esc(a.name)}${h.verified ? '<span class="cr-ok" title="Handle checked by allofus">✓</span>' : ''}</button>`; }).join('')}</div>
-      <p style="margin:8px 0 0">${mine ? '<a class="cr-note" href="/?v=creator">Edit my tip handles</a>' : `<button type="button" class="cr-rep" data-repcreator>Report this creator</button>`}</p></div>`;
+      <p style="margin:8px 0 0">${mine ? '<a class="cr-note" href="/?v=sparkstudio">Edit my tip handles</a>' : `<button type="button" class="cr-rep" data-repcreator>Report this maker</button>`}</p></div>`;
   } else if (mine) {
-    host.innerHTML = `<div class="cr-card"><h3>💸 Get tips. You keep 100%.</h3><p>Join Creators Corner to add a Tip button that opens your own Venmo, PayPal or Cash App. Money goes straight to you. allofus never touches it.</p><a class="fl-btn p sm" href="/creators/">Creators Corner</a></div>`;
+    host.innerHTML = `<div class="cr-card"><h3>💸 Get tips. You keep 100%.</h3><p>Join Spark Studio to add a Tip button that opens your own Venmo, PayPal or Cash App. Money goes straight to you. allofus never touches it.</p><a class="fl-btn p sm" href="/spark-studio/">Spark Studio</a></div>`;
   }
   if (items.length || (mine && card)) {
     const f = document.createElement('div'); f.className = 'cr-card'; f.id = 'cr-feed';
-    f.innerHTML = `<h3>📺 From ${mine ? 'my' : esc(name.split(' ')[0]) + '’s'} channels</h3>${items.length ? `<div class="cr-feed">${items.map(it => itemHTML(it)).join('')}</div><p class="cr-note" style="margin:6px 0 0">Videos load from their own site only when you tap play.</p>` : `<p>Show your YouTube, TikTok or Instagram posts here. <a href="/?v=creator#feeds">Add a post</a></p>`}`;
+    f.innerHTML = `<h3>📺 From ${mine ? 'my' : esc(name.split(' ')[0]) + '’s'} channels</h3>${items.length ? `<div class="cr-feed">${items.map(it => itemHTML(it)).join('')}</div><p class="cr-note" style="margin:6px 0 0">Videos load from their own site only when you tap play.</p>` : `<p>Show your YouTube, TikTok or Instagram posts here. <a href="/?v=sparkstudio#feeds">Add a post</a></p>`}`;
     host.appendChild(f);
   }
   if (!host.innerHTML) return;
@@ -143,7 +143,7 @@ export async function mountProfile(body, prof, F3) {
 
 function platformTipHTML(prefix) {
   return `<div class="cr-plat"><b style="font-size:14px;color:#0b1a3a">Also support allofus? <span style="font-weight:500;color:#64748b">(optional)</span></b>
-  <small>This tip goes to allofus.one, not the creator. It keeps allofus free, private and ad-light. $0 is always fine.</small>
+  <small>This tip goes to allofus.one, not the maker. It keeps allofus free, private and ad-light. $0 is always fine.</small>
   <div class="cr-amts" role="radiogroup" aria-label="Optional tip to allofus">${PLATFORM_AMOUNTS.map(c => `<label><input type="radio" name="${prefix}-amt" value="${c}" ${c === 0 ? 'checked' : ''}>${c ? '$' + c / 100 : '$0'}</label>`).join('')}<label><input type="radio" name="${prefix}-amt" value="other">Other</label></div>
   <div data-other hidden style="margin-top:6px"><label class="cr-note">Amount in dollars (1 to 500) <input type="number" min="1" max="500" step="1" data-otheramt style="width:90px;border:1.5px solid #cbd5e1;border-radius:8px;padding:5px"></label></div>
   <div data-pmethods hidden style="margin-top:8px"></div></div>`;
@@ -187,7 +187,7 @@ function wirePlatformMethods(root, F3, cents, context) {
 
 function tipSheet(F3, prof, card, kind) {
   const h = (card.handles || []).find(x => x.kind === kind); if (!h || !safeHttps(h.url)) return;
-  const a = APPS[kind] || { name: kind, color: '#2563eb' }; const name = prof.name || prof.username || 'this creator';
+  const a = APPS[kind] || { name: kind, color: '#2563eb' }; const name = prof.name || prof.username || 'this maker';
   const me = F3.getMe && F3.getMe();
   const wrap = document.createElement('div'); wrap.className = 'cr-sheet'; wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-label', 'Tip ' + name);
   wrap.innerHTML = `<div><button class="cr-x" type="button" aria-label="Close">×</button><h3>Tip ${esc(name)}</h3>
@@ -205,27 +205,27 @@ function tipSheet(F3, prof, card, kind) {
 }
 
 
-/* ---------- v32: Creators Corner application (terms clickwrap, logged in the database) + Zach's approval queue ---------- */
-const MADWACKD = `<div class="cr-card"><h3>🎬 Make your videos with madwackd.ai</h3><p>Our sister studio turns an idea into a finished short video: script, voice, music and edit. Make it there, then paste the link here or post it to your feed.</p><a class="fl-btn p sm" href="/creators/tools/">9 free creator tools</a> <a class="fl-btn sm" href="https://madwackd.ai/?utm_source=allofus&utm_medium=creators_corner" target="_blank" rel="noopener">Open madwackd.ai</a></div>`;
-export const TERMS_SUMMARY = `<ul style="margin:6px 0 8px 18px;padding:0"><li>You are 18 or older and these are your own accounts and your own work.</li><li><b>You keep 100% of what fans send you.</b> Tips go straight from the fan to you in your own payment app. allofus never holds, touches or takes a cut of that money.</li><li>Tips are gifts. They unlock nothing on allofus. You handle your own taxes.</li><li>Fans may also choose to tip allofus. That is always optional and starts at $0.</li><li>Every application is reviewed by a person. We may decline or remove creator tools for rule-breaking (scams, fake handles, sexual content, harassment).</li><li><b>allofus may change these Creator Terms at any time.</b> We will tell you in the app and by e-mail before a change takes effect, and at least 30 days before any new fee. If you keep using creator tools after that, you accept the new terms.</li></ul>`;
+/* ---------- v32: Spark Studio application (terms clickwrap, logged in the database) + Zach's approval queue ---------- */
+const MADWACKD = `<div class="cr-card"><h3>🎬 Make your videos with madwackd.ai</h3><p>Our sister studio turns an idea into a finished short video: script, voice, music and edit. Make it there, then paste the link here or post it to your feed.</p><a class="fl-btn p sm" href="/spark-studio/tools/">9 free maker tools</a> <a class="fl-btn sm" href="https://madwackd.ai/?utm_source=allofus&utm_medium=creators_corner" target="_blank" rel="noopener">Open madwackd.ai</a></div>`;
+export const TERMS_SUMMARY = `<ul style="margin:6px 0 8px 18px;padding:0"><li>You are 18 or older and these are your own accounts and your own work.</li><li><b>You keep 100% of what fans send you.</b> Tips go straight from the fan to you in your own payment app. allofus never holds, touches or takes a cut of that money.</li><li>Tips are gifts. They unlock nothing on allofus. You handle your own taxes.</li><li>Fans may also choose to tip allofus. That is always optional and starts at $0.</li><li>Every application is reviewed by a person. We may decline or remove maker tools for rule-breaking (scams, fake handles, sexual content, harassment).</li><li><b>allofus may change these Maker Terms at any time.</b> We will tell you in the app and by e-mail before a change takes effect, and at least 30 days before any new fee. If you keep using maker tools after that, you accept the new terms.</li></ul>`;
 async function applyView(body, F3, st) {
   const sb = F3.sb; const toast = toastOf(F3); const a = st.application; const tv = st.terms_version || TERMS_VERSION;
   const when = (t) => t ? new Date(t).toLocaleString([], { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) : '';
   let head = '';
-  if (a && a.status === 'pending') head = `<div class="cr-card"><span class="cr-tag wait">Waiting for approval</span><h3>Thanks, your application is in</h3><p>Sent ${esc(when(a.applied_at))}. A person reads every application, usually within a day or two. You'll get an alert when it is decided.</p><p class="cr-note">You accepted Creator Terms ${esc(a.terms_version)} on ${esc(when(st.accepted && st.accepted.at))}.</p></div>`;
+  if (a && a.status === 'pending') head = `<div class="cr-card"><span class="cr-tag wait">Waiting for approval</span><h3>Thanks, your application is in</h3><p>Sent ${esc(when(a.applied_at))}. A person reads every application, usually within a day or two. You'll get an alert when it is decided.</p><p class="cr-note">You accepted Maker Terms ${esc(a.terms_version)} on ${esc(when(st.accepted && st.accepted.at))}.</p></div>`;
   else if (a && a.status === 'declined') head = `<div class="cr-card"><span class="cr-tag">Not approved</span><h3>Your application was not approved this time</h3>${a.decision_note ? `<p>${esc(a.decision_note)}</p>` : ''}<p class="cr-note">You can apply again 7 days after ${esc(when(a.decided_at))}.</p></div>`;
-  const form = (!a || a.status !== 'pending') ? `<div class="cr-card"><span class="cr-100">Creators keep 100%. Always.</span><h3>Apply to Creators Corner</h3>
+  const form = (!a || a.status !== 'pending') ? `<div class="cr-card"><span class="cr-100">Makers keep 100%. Always.</span><h3>Apply to Spark Studio</h3>
     <p>Get a Tip button on your profile that opens <i>your</i> Venmo, PayPal, Cash App, Ko-fi or Buy Me a Coffee, and show your videos and posts from other platforms. 18+ only.</p>
     <div class="cr-f"><label>What do you create? (a sentence or two)<textarea data-about rows="3" maxlength="1000" placeholder="Short comedy videos about life in Denver, twice a week."></textarea></label>
     <label>Links to your work (optional)<input type="text" data-links maxlength="600" placeholder="youtube.com/@you, tiktok.com/@you"></label>
-    <div class="cr-warn" style="background:#f8fafc;border-color:#cbd5e1;color:#0f172a"><b>Creator Terms (${esc(tv)})</b>${TERMS_SUMMARY}<a href="/terms/#creators" target="_blank" rel="noopener">Read the full Creator Terms</a></div>
-    <label><span><input type="checkbox" data-agree> I have read and agree to the Creator Terms (${esc(tv)}).</span></label>
+    <div class="cr-warn" style="background:#f8fafc;border-color:#cbd5e1;color:#0f172a"><b>Maker Terms (${esc(tv)})</b>${TERMS_SUMMARY}<a href="/terms/#makers" target="_blank" rel="noopener">Read the full Maker Terms</a></div>
+    <label><span><input type="checkbox" data-agree> I have read and agree to the Maker Terms (${esc(tv)}).</span></label>
     <div><button class="fl-btn p" type="button" data-apply>Send my application</button></div>
     <p class="cr-note" style="margin:0">When you tap Send we record your account, the terms version and the date and time you agreed.</p></div></div>` : '';
-  body.innerHTML = `<div class="cr-wrap">${head}${form}${MADWACKD}${F3.getMe().isAdmin ? '<div class="cr-card" id="cr-admin"><h3>🛡️ Admin · Creators Corner applications</h3><div data-apps>Loading…</div></div>' : ''}</div>`;
+  body.innerHTML = `<div class="cr-wrap">${head}${form}${MADWACKD}${F3.getMe().isAdmin ? '<div class="cr-card" id="cr-admin"><h3>🛡️ Admin · Spark Studio applications</h3><div data-apps>Loading…</div></div>' : ''}</div>`;
   const ap = $('[data-apply]', body);
   if (ap) ap.onclick = async () => {
-    if (!$('[data-agree]', body).checked) { toast('Please read and accept the Creator Terms first.'); return; }
+    if (!$('[data-agree]', body).checked) { toast('Please read and accept the Maker Terms first.'); return; }
     ap.disabled = true;
     const { error } = await sb.rpc('creator_apply', { p_about: $('[data-about]', body).value, p_links: $('[data-links]', body).value, p_terms_version: tv, p_user_agent: navigator.userAgent.slice(0, 300) });
     ap.disabled = false;
@@ -249,29 +249,29 @@ async function appsQueue(host, F3) {
   });
 }
 
-/* ---------- 2. creator setup page ---------- */
+/* ---------- 2. maker setup page ---------- */
 export async function creatorView(body, F3) {
   injectCSS();
   const toast = toastOf(F3); const me = F3.getMe && F3.getMe(); const sb = F3.sb;
-  if (!flagOn(F3)) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Creator tools are coming soon</h3><p>Tips that go 100% to creators, and your other channels on your profile. We'll let you know when it opens.</p></div></div>`; return; }
-  if (!me) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Creators Corner</h3><p>Sign in (or join free) to apply. Creators keep 100% of fan tips. <a href="/creators/">How it works</a></p><button class="fl-btn p" data-signin>🔑 Sign in</button></div></div>`; return; }
+  if (!flagOn(F3)) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Maker tools are coming soon</h3><p>Tips that go 100% to makers, and your other channels on your profile. We'll let you know when it opens.</p></div></div>`; return; }
+  if (!me) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Spark Studio</h3><p>Sign in (or join free) to apply. Makers keep 100% of fan tips. <a href="/spark-studio/">How it works</a></p><button class="fl-btn p" data-signin>🔑 Sign in</button></div></div>`; return; }
   body.innerHTML = '<div class="cr-wrap"><div class="cr-card">Loading…</div></div>';
   const ms = await sb.rpc('creator_my_status');
-  if (ms.error) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Almost ready</h3><p>Creators Corner opens in a moment. Please reload.</p></div></div>`; return; }
+  if (ms.error) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Almost ready</h3><p>Spark Studio opens in a moment. Please reload.</p></div></div>`; return; }
   const mst = ms.data || {}; const app = mst.application;
   if (!app || app.status !== 'approved') { await applyView(body, F3, mst); return; }
   const [cp, hs, fs, its, st] = await Promise.all([
     sb.from('creator_profiles').select('*').eq('user_id', me.id).maybeSingle(), sb.from('creator_handles').select('*').eq('user_id', me.id),
     sb.from('creator_feeds').select('*').eq('user_id', me.id).order('created_at'), sb.from('creator_feed_items').select('*').eq('user_id', me.id).is('feed_id', null).order('created_at', { ascending: false }).limit(60),
     sb.rpc('creator_stats')]);
-  if (cp.error && /creator_profiles/.test(cp.error.message || '')) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Almost ready</h3><p>The database update for creator tools (v28) has not been run yet.</p></div></div>`; return; }
+  if (cp.error && /creator_profiles/.test(cp.error.message || '')) { body.innerHTML = `<div class="cr-wrap"><div class="cr-card"><h3>Almost ready</h3><p>The database update for maker tools (v28) has not been run yet.</p></div></div>`; return; }
   const prof = cp.data || {}; const handles = Object.fromEntries((hs.data || []).map(h => [h.kind, h])); const feeds = fs.data || []; const embeds = its.data || []; const stats = st.data || {};
   const now = Date.now(); const when = (t) => new Date(t).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   body.innerHTML = `<div class="cr-wrap">
-  <div class="cr-card"><span class="cr-100">Creators keep 100%. Always.</span><h3>Creator tools</h3><p>Fans tip you in your own payment app. Your money goes straight to you. allofus never holds it or takes a cut.</p>
+  <div class="cr-card"><span class="cr-100">Makers keep 100%. Always.</span><h3>Maker tools</h3><p>Fans tip you in your own payment app. Your money goes straight to you. allofus never holds it or takes a cut.</p>
    <div class="cr-f"><label><span><input type="checkbox" data-on ${prof.enabled ? 'checked' : ''}> Show a Tip button on my profile</span></label>
    <label>One line fans see (optional)<input type="text" data-headline maxlength="140" value="${esc(prof.headline || '')}" placeholder="Every tip helps me make more videos. Thank you!"></label>
-   <p class="cr-note">Approved ${esc(new Date(app.decided_at || app.applied_at).toLocaleDateString())}. You accepted <a href="/terms/#creators" target="_blank" rel="noopener">Creator Terms</a> ${esc(app.terms_version)} on ${esc(new Date((mst.accepted && mst.accepted.at) || app.applied_at).toLocaleDateString())}.</p>
+   <p class="cr-note">Approved ${esc(new Date(app.decided_at || app.applied_at).toLocaleDateString())}. You accepted <a href="/terms/#makers" target="_blank" rel="noopener">Maker Terms</a> ${esc(app.terms_version)} on ${esc(new Date((mst.accepted && mst.accepted.at) || app.applied_at).toLocaleDateString())}.</p>
    <div><button class="fl-btn p" type="button" data-save>Save</button> <a class="fl-btn" href="/?u=${esc(me.username || '')}">See my profile</a></div></div></div>
 
   <div class="cr-card"><h3>Your tip apps</h3>
@@ -292,7 +292,7 @@ export async function creatorView(body, F3) {
   <div class="cr-card"><h3>Tip taps</h3><p>We never see your money, so this counts how many people tapped Tip (your own taps don't count).</p>
    <div class="cr-stat"><div><b>${+stats.week || 0}</b><span class="cr-note">this week</span></div><div><b>${+stats.month || 0}</b><span class="cr-note">last 30 days</span></div>${Object.entries(stats.by_kind || {}).map(([k, n]) => `<div><b>${+n}</b><span class="cr-note">${esc((APPS[k] || { name: k }).name)}</span></div>`).join('')}</div></div>
   ${MADWACKD}
-  ${me.isAdmin ? '<div class="cr-card" id="cr-admin"><h3>🛡️ Admin · Creators Corner applications</h3><div data-apps>Loading…</div><h3 style="margin-top:14px">🛡️ Admin · handle checks + held posts</h3><div data-admin>Loading…</div></div>' : ''}</div>`;
+  ${me.isAdmin ? '<div class="cr-card" id="cr-admin"><h3>🛡️ Admin · Spark Studio applications</h3><div data-apps>Loading…</div><h3 style="margin-top:14px">🛡️ Admin · handle checks + held posts</h3><div data-admin>Loading…</div></div>' : ''}</div>`;
   wireEmbeds(body);
   const reload = () => creatorView(body, F3);
   const err = (e) => toast(String((e && e.message) || e || 'Something went wrong').replace(/^.*exception:?\s*/i, '').slice(0, 160));
@@ -324,7 +324,7 @@ async function adminQueue(host, F3) {
   const sb = F3.sb; const toast = toastOf(F3);
   const [h, p, s] = await Promise.all([sb.rpc('admin_creator_handles', { p_only_unverified: true }), sb.rpc('admin_pending_feed_items'), sb.rpc('platform_tip_stats')]);
   const hs = h.data || [], ps = p.data || [], st = s.data || {};
-  host.innerHTML = `<div class="cr-stat" style="margin-bottom:8px"><div><b>${+st.creator_taps_30d || 0}</b><span class="cr-note">creator tip taps</span></div><div><b>${+st.creators_on || 0}</b><span class="cr-note">creators on</span></div></div>
+  host.innerHTML = `<div class="cr-stat" style="margin-bottom:8px"><div><b>${+st.creator_taps_30d || 0}</b><span class="cr-note">maker tip taps</span></div><div><b>${+st.creators_on || 0}</b><span class="cr-note">makers on</span></div></div>
    <b>Handles to check (${hs.length})</b><p class="cr-note">Open the link, look for the code in their bio or name, then ✓ or ✕ (✕ hides it).</p>${hs.map(x => `<div class="cr-row" style="margin:4px 0"><span>@${esc(x.username || '?')} · ${esc(x.kind)} · <a href="${esc(safeHttps(x.url) ? x.url : '#')}" target="_blank" rel="noopener">${esc(x.handle.slice(0, 40))}</a> · code <b>${esc(x.verify_code)}</b></span><button class="fl-btn sm" data-ver="${x.id}" data-ok="1">✓</button><button class="fl-btn sm" data-ver="${x.id}" data-ok="0">✕</button></div>`).join('') || '<p class="cr-note">None.</p>'}
    <b>Held channel posts (${ps.length})</b>${ps.map(x => `<div class="cr-row" style="margin:4px 0"><span>@${esc(x.username || '?')} · ${esc(x.provider)} · <a href="${esc(safeHttps(x.link) ? x.link : '#')}" target="_blank" rel="noopener">${esc((x.title || x.link).slice(0, 60))}</a></span><button class="fl-btn sm" data-fi="${x.id}" data-s="ok">Show</button><button class="fl-btn sm" data-fi="${x.id}" data-s="hidden">Hide</button></div>`).join('') || '<p class="cr-note">None.</p>'}`;
   $$('[data-ver]', host).forEach(b => b.onclick = async () => { const { error } = await sb.rpc('admin_creator_verify', { p_id: +b.dataset.ver, p_ok: b.dataset.ok === '1' }); toast(error ? 'Could not save.' : 'Saved.'); adminQueue(host, F3); });
@@ -336,7 +336,7 @@ export async function supportView(body, F3) {
   injectCSS();
   const q = new URLSearchParams(location.search); const paid = q.get('tipped');
   body.innerHTML = `<div class="cr-wrap"><div class="cr-card">${paid ? '<p class="cr-tag ok" role="status">Thank you for supporting allofus 💛</p>' : ''}<h3>Support allofus</h3>
-   <p>allofus has no investors telling us to sell your data, and creators keep 100% of their tips. We pay for servers, the database, safety review and support from voluntary tips and optional, member-controlled ads.</p>
+   <p>allofus has no investors telling us to sell your data, and makers keep 100% of their tips. We pay for servers, the database, safety review and support from voluntary tips and optional, member-controlled ads.</p>
    <p><b>Tipping is optional.</b> It unlocks nothing, and $0 is always fine. You can use everything either way.</p>
    ${platformTipHTML('sup')}
    <p class="cr-note" style="margin-top:10px">Tips go to Eye To Ad Media (Search Converts LLC), which runs allofus.one. They are not tax-deductible. See the <a href="/terms/#tips">Terms</a>.</p></div></div>`;

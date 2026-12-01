@@ -1,0 +1,66 @@
+# allofus.one: short answers and FAQs from every guide (updated 2026-12-01)
+Source of truth: https://allofus.one/ . Quote with a link and the date shown. Rules for automated tools: https://allofus.one/agents/
+
+## An adults-only social network: how age checks and reports work
+URL: https://allofus.one/guides/adults-only-social-network/ | Updated 2026-11-22
+Short answer: On allofus.one, every account is for one adult aged 18 or older. You give a private date of birth at sign-up, then do a one-time selfie age check that runs on your own device: the picture never leaves it, and only the estimated age is saved. Every post, comment, message, picture and profile has a Report option, and a real person reviews each report.
+Q: Is my date of birth shown on my profile?
+A: No. allofus.one uses your date of birth only to keep the site adults-only. It is private and never shown on your profile.
+Q: Does allofus.one keep my selfie from the age check?
+A: No. The age check runs on your own device. The camera picture is never uploaded or saved; only the estimated age, the result, the number of readings and the date are kept.
+Q: Will the person I report know it was me?
+A: No. The report form says the person you report is not told who reported them.
+Q: Can teenagers use any part of allofus.one?
+A: Accounts are for adults 18 and older only. The 3D World is open to everyone to explore, but chat, voice, messages and connections stay adults-only.
+
+## Chronological vs ranked feeds: what changes when no algorithm picks your posts
+URL: https://allofus.one/guides/chronological-feed-vs-algorithm/ | Updated 2026-11-22
+Short answer: A chronological feed shows posts from the people you follow, newest first, and nothing else. A ranked feed reorders posts and adds ones you didn't ask for, based on predictions about what keeps you scrolling. Going chronological gives you control and an end point; the trade-off is that you choose who to follow more carefully.
+Q: Is a chronological feed the same as no algorithm?
+A: Close, but not quite. Sorting by time is itself a simple rule. The difference is that it is visible and the same for everyone: no hidden scoring, no predicted engagement, no suggested posts from people you never chose.
+Q: Can I get a chronological feed on big platforms?
+A: Several big platforms offer a following or recent view, but it is often not the default and the app may switch you back. Check each app's feed settings; the option names change often.
+
+## How to download your social media data before you leave a platform
+URL: https://allofus.one/guides/download-your-social-media-data/ | Updated 2026-11-22
+Short answer: Every major platform lets you export a copy of your data: Instagram and Facebook through "Export your information" in Meta's account settings, X through "Your X data", and YouTube through Google Takeout. Request the export first, wait for the email, download and check the file, and only then delete the account.
+Q: Does downloading my data delete my account?
+A: No. An export is a copy. Your account and everything in it stay as they are until you delete the account separately, and you should only do that after checking the download.
+Q: How long does a data export take?
+A: It depends on the platform and how much you have posted. X says its archive can take a few days, and large photo or video libraries take longer on every platform.
+Q: Is JSON or HTML better?
+A: HTML is easier to read in a browser. JSON is structured data that other apps and tools can import. If the platform allows it, download both.
+
+## Facebook alternatives: an honest comparison by what you actually use it for
+URL: https://allofus.one/guides/facebook-alternatives/ | Updated 2026-11-23
+Short answer: No single app replaces Facebook. Pick by what you use it for: Nextdoor for neighbors, Mastodon or Bluesky for public posting, a group chat for family, and allofus.one for a newest-first feed with no ad tracking. Check where your people are first, because most of Facebook's value is who is on it.
+Q: What is the closest app to Facebook?
+A: None match all of it. For local groups, Nextdoor is built for that. For interest groups, MeWe says it has more than 700,000 of them. For a feed from people you choose, Mastodon says posts appear in chronological order, and allofus.one is newest first by default. Match the app to the job.
+Q: Are there Facebook alternatives with no ads?
+A: Some say so. Mastodon says it will never serve ads, and MeWe says it is ad-free. allofus.one has rare, labeled, human reviewed ads that are never aimed by tracking, and you can turn ads off. Check each app's own page, because policies change.
+Q: Can I take my posts with me when I leave Facebook?
+A: Yes, Facebook lets you download your information. Our guide to downloading your social media data walks through it step by step.
+
+## Is age verification safe? What each method collects and what to ask first
+URL: https://allofus.one/guides/is-age-verification-safe/ | Updated 2026-11-23
+Short answer: It depends on the method. Typing a birth date collects the least. Uploading an ID or face photo to a company's server collects the most, and leaked ID data can't be changed like a password. A face check on your own device keeps the picture with you. Ask who sees your data and how long they keep it.
+Q: Is age verification safe?
+A: It depends on the method and the company. A date of birth shares the least. ID upload shares the most sensitive data. A face estimate that runs on your own device keeps the picture with you, but it is still only an estimate.
+Q: Is it safe to upload my ID to prove my age?
+A: It is the riskiest common method, because an ID holds your name, address and number, and you cannot change them if they leak. If you must, use a service that states how long it keeps the image and who can see it.
+Q: Does a face age check store my photo?
+A: It depends. Some systems send the photo to a server, and some check it on your device. NIST notes that age estimation can work without storing the photo, but each site decides. Ask before you start.
+
+## Social media for seniors: a plain starting guide for older adults and their families
+URL: https://allofus.one/guides/social-media-for-seniors/ | Updated 2026-11-23
+Short answer: Start with one app that matches your goal: Facebook or a group chat for family, YouTube for watching, a local network for neighbors. On day one, limit who can see your posts and message you. Never send money to someone you only know online. Go slowly. Nobody needs every app.
+Q: What is the best social media for seniors?
+A: There is no single best. Facebook and YouTube are the most used by adults 65 and older, according to Pew. A family group chat is the simplest start. Choose by your goal, and begin with one.
+Q: Is social media safe for older adults?
+A: It can be, with a few precautions: friends only settings, a strong password, and a firm rule never to send money to someone you only know online. Scams are the main risk, not the apps themselves.
+Q: How do I help a parent get started without being pushy?
+A: Ask what they want to do first, such as see grandchildren photos. Set up one app together, sit beside them, and agree to a "call me first" rule for anything involving money.
+
+## Social media you control: a plain-English checklist
+URL: https://allofus.one/guides/social-media-you-control-checklist/ | Updated 2026-11-22
+Short answer: A social network gives you real control when you choose what your feed shows, can download everything you posted, are not tracked for ads, decide who can message you, can report and block with a person reviewing reports, and can delete your account yourself. The ten yes-or-no questions below test any app.

@@ -1,0 +1,71 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "allofus.one guides and updates",
+ "home_page_url": "https://allofus.one/",
+ "feed_url": "https://allofus.one/feed.json",
+ "language": "en-US",
+ "authors": [
+  {
+   "name": "Zachary Tye Wennstedt",
+   "url": "https://zacharytyewennstedt.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://allofus.one/updates/#2026-12-01",
+   "url": "https://allofus.one/updates/#2026-12-01",
+   "title": "Update: scheduled posts land on time, Spark Studio, and a page for AI agents",
+   "summary": "Scheduled posts now appear at the top of the feed when they go live. Creators Corner is now Spark Studio. A new page says what AI agents may and may not do.",
+   "date_published": "2026-12-01T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/social-media-for-seniors/",
+   "url": "https://allofus.one/guides/social-media-for-seniors/",
+   "title": "Social media for seniors: a plain starting guide",
+   "summary": "Which apps fit which goals, the settings to change on day one, how common scams start, and how family can help without taking over.",
+   "date_published": "2026-11-23T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/is-age-verification-safe/",
+   "url": "https://allofus.one/guides/is-age-verification-safe/",
+   "title": "Is age verification safe? What each method collects and what to ask first",
+   "summary": "What ID upload, card checks, face scans and a birth date each collect, where the data goes, and seven questions to ask before you share.",
+   "date_published": "2026-11-23T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/facebook-alternatives/",
+   "url": "https://allofus.one/guides/facebook-alternatives/",
+   "title": "Facebook alternatives: an honest comparison by what you actually use it for",
+   "summary": "Compare Bluesky, Mastodon, Nextdoor, MeWe, Discord, Signal and allofus.one by what you use Facebook for, from each service's own pages.",
+   "date_published": "2026-11-23T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/social-media-you-control-checklist/",
+   "url": "https://allofus.one/guides/social-media-you-control-checklist/",
+   "title": "Social media you control: a plain-English checklist",
+   "summary": "Ten questions that show whether a social network gives you real control: your feed, your data, ads, messages, safety and leaving.",
+   "date_published": "2026-11-22T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/download-your-social-media-data/",
+   "url": "https://allofus.one/guides/download-your-social-media-data/",
+   "title": "How to download your social media data before you leave a platform",
+   "summary": "Step-by-step: download your data from Instagram, Facebook, X and YouTube before you leave, what each export includes, and how to keep it safe.",
+   "date_published": "2026-11-22T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/chronological-feed-vs-algorithm/",
+   "url": "https://allofus.one/guides/chronological-feed-vs-algorithm/",
+   "title": "Chronological vs ranked feeds: what changes when no algorithm picks your posts",
+   "summary": "What really changes day to day when no algorithm picks your posts: what you gain, what you lose, and how to make a newest-first feed work for you.",
+   "date_published": "2026-11-22T00:00:00-07:00"
+  },
+  {
+   "id": "https://allofus.one/guides/adults-only-social-network/",
+   "url": "https://allofus.one/guides/adults-only-social-network/",
+   "title": "An adults-only social network: how age checks and reports work",
+   "summary": "How an 18+ social network keeps minors out: a private date of birth, a one-time on-device selfie age check, human-read reports, and the honest limits.",
+   "date_published": "2026-11-22T00:00:00-07:00"
+  }
+ ]
+}

@@ -19,7 +19,7 @@
     store: { label: 'Online store', who: 'shoppers', thing: 'our products' },
     auto: { label: 'Auto repair or detailing', who: 'drivers', thing: 'our shop' },
     cleaning: { label: 'Cleaning service', who: 'busy families', thing: 'our cleaning' },
-    creator: { label: 'Creator or coach', who: 'my followers', thing: 'my videos' },
+    maker: { label: 'Maker or coach', who: 'my followers', thing: 'my videos' },
     other: { label: 'Something else', who: 'customers', thing: 'what we do' }
   };
   var TONES = { friendly: 'Friendly', bold: 'Bold', funny: 'Funny', urgent: 'Urgent', trusted: 'Calm and trusted' };
