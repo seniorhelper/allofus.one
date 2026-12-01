@@ -362,7 +362,7 @@ export async function captchaToken() {
 }
 
 const GUARDED_CLIENTS = new WeakSet();
-export function guardClient(sb) {
+export function guardClient(sb) { try { if (sb && sb.auth && !sb.__aouRec) { sb.__aouRec = 1; sb.auth.onAuthStateChange(async (ev) => { if (ev !== 'PASSWORD_RECOVERY' || window.__aouRecDone) return; window.__aouRecDone = 1; const pw = prompt('Choose a new password (at least 8 characters):') || ''; if (pw.length < 8) { alert('Password not changed: it needs at least 8 characters. Open the link in your email again to retry.'); return; } const { error } = await sb.auth.updateUser({ password: pw }); alert(error ? 'Could not change it: ' + error.message : 'Password changed.'); }); } } catch (e) { }
   if (!sb || GUARDED_CLIENTS.has(sb)) return sb; GUARDED_CLIENTS.add(sb); if (!CLIENT) CLIENT = sb;
   try { installUploadGuard(sb); } catch (e) { console.warn('safety upload guard', e); }
   try { installRealtimeGuard(sb); } catch (e) { console.warn('safety realtime guard', e); }
