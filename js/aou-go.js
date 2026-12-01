@@ -17,7 +17,7 @@ export const GO_GROUPS = [
   { key: 'learn', label: 'Learn and make', icon: '📚', note: 'Open to look. Saving your work needs a free account (adults 18+).',
     ids: ['observatory', 'water', 'rocket', 'conference', 'worlds'],
     urls: [['LIFEboard', '/?v=board', '🏠'], ['LIFEspark', '/?v=spark', '✨'], ['Courses', '/?v=courses', '🎓'], ['FLOWworks pads', '/?v=work', '🧩'], ['World Window', '/?v=discover', '📰'], ['Video', '/?v=video', '🎬'],
-      ['Creators Corner', '/creators/', '⭐'], ['Free creator tools', '/creators/tools/', '🛠️'], ['My brand page', '/?v=brand', '💼'], ['Grow my business', '/?v=grow', '🚀'], ['Marketing dash', '/?v=marketing', '📈'], ['LIFEspark Lift', '/lift/', '📣']] },
+      ['Spark Studio', '/spark-studio/', '⭐'], ['Free maker tools', '/spark-studio/tools/', '🛠️'], ['My brand page', '/?v=brand', '💼'], ['Grow my business', '/?v=grow', '🚀'], ['Marketing dash', '/?v=marketing', '📈'], ['LIFEspark Lift', '/lift/', '📣']] },
   { key: 'people', label: 'Meet people', icon: '💬', note: 'For signed-in members, adults 18+. Each page checks this when it opens.',
     ids: ['gmatch'],
     urls: [['Feed', '/', '📰'], ['My profile', '/?v=u', '🙂'], ['Connections', '/?v=conn', '🤝'], ['Audiences', '/?v=circles', '⭕'], ['Constellations', '/constellations/', '🌟'], ['Events', '/?v=events', '📅'],
