@@ -41,6 +41,12 @@
 { "imports": { "three": "/vendor/three/three.module.min.js",
                "three/addons/": "/vendor/three/jsm/" } }
 </script>
+<script>/* Dec 1 2026 · stay in VR between pages: catch the browser's 'sessiongranted' hand-over before any module loads, then start the granted session (no tap needed) as soon as the VR layer is attached, so the menu and laser are there from the first frame. If it never comes, the ?vr=1 door asks for one tap. */
+(function () { try { var xr = navigator.xr; if (!xr || !xr.addEventListener || /[?&]xrsim=1/.test(location.search)) return; var busy = false;
+  window.__aouXrTake = function () { if (busy) return; busy = true; var t0 = Date.now(); var iv = setInterval(function () { try { var a = window.WVM_APP, b = document.getElementById('wvm-vr'); if (a && a.renderer && a.renderer.xr && a.renderer.xr.isPresenting) { clearInterval(iv); return; } var ready = a && (a._xrLayer || /[?&]vr=basic/.test(location.search) || Date.now() - t0 > 15000); if (b && ready && /enter vr/i.test(b.textContent || '')) { clearInterval(iv); b.click(); return; } if (Date.now() - t0 > 60000) { clearInterval(iv); busy = false; } } catch (e) { clearInterval(iv); busy = false; } }, 150); };
+  xr.addEventListener('sessiongranted', function () { window.__aouXrGranted = Date.now(); try { localStorage.setItem('aou_xr_grant', String(Date.now())); } catch (e) { } window.__aouXrTake(); });
+} catch (e) { } })();
+</script>
 <link rel="modulepreload" href="/vendor/three/three.module.min.js">
 <link rel="modulepreload" href="/vendor/three/jsm/loaders/GLTFLoader.js">
 <style>

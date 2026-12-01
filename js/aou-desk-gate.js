@@ -3,6 +3,8 @@
 import { gateOk, gateToken } from './aou-desk-logic.js';
 
 const $ = (id) => document.getElementById(id);
+/* Dec 1 2026 · stay in VR between pages: a session the browser hands over from the last page ('sessiongranted') is noted here, as early as the page allows; the desk starts it once it is drawn (window.__aouDeskTake) */
+try { if (navigator.xr && navigator.xr.addEventListener) navigator.xr.addEventListener('sessiongranted', () => { window.__aouXrGranted = Date.now(); try { if (window.__aouDeskTake) window.__aouDeskTake(); } catch (e) { } }); } catch (e) { }
 const GK = 'aou_desk_gate', LEN = 6;
 let code = '', busy = false, fails = 0, waitUntil = 0;
 

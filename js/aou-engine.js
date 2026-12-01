@@ -816,7 +816,7 @@ export class WVM {
     // VR
     try {
       if ('xr' in navigator) {
-        navigator.xr.isSessionSupported('immersive-vr').then(ok => { if (ok) { const btn = VRButton.createButton(renderer); btn.id = 'wvm-vr'; this.hud.appendChild(btn); } else this._vrBadge(); }).catch(() => this._vrBadge());
+        navigator.xr.isSessionSupported('immersive-vr').then(ok => { if (ok) { /* Dec 1 2026: a session handed over from the last page ('sessiongranted') is started by the page's own taker (window.__aouXrTake) once the VR layer is attached; three's button would start it before the layer exists (no menu, no laser) */ if (VRButton.xrSessionIsGranted) { VRButton.xrSessionIsGranted = false; window.__aouXrGranted = window.__aouXrGranted || Date.now(); try { window.__aouXrTake && window.__aouXrTake(); } catch (e) { } } const btn = VRButton.createButton(renderer); btn.id = 'wvm-vr'; this.hud.appendChild(btn); } else this._vrBadge(); }).catch(() => this._vrBadge());
         renderer.xr.addEventListener('sessionstart', () => this._xrStart());
         renderer.xr.addEventListener('sessionend', () => this._xrEnd());
       }
@@ -1080,7 +1080,14 @@ export class WVM {
     /* from inside a headset: end the XR session cleanly first (the browser tearing it down mid-navigation is the glitch), carry ?vr=1 so the next page shows the one-tap door right away */
     if (this.renderer && this.renderer.xr && this.renderer.xr.isPresenting) {
       try { const u = new URL(url, location.href); if (/^https?:$/.test(u.protocol) && /(^|\.)(worldvrmall\.com|allofus\.one|thevrgalaxy\.com|anotherdimensionvr\.com|virtualrealityadventure\.com|vrflyingsimulator\.com|comicscomealive\.com|advertisingforrestaurant\.com)$/i.test(u.hostname.replace(/^www\./, '')) || u.origin === location.origin) { if (!u.searchParams.has('vr')) u.searchParams.set('vr', '1'); if (u.origin !== location.origin && !u.searchParams.has('from')) u.searchParams.set('from', 'allofus'); url = u.href; } } catch (e) { }
-      try { sessionStorage.setItem('wvm_vr_hop', '1'); } catch (e) { }
+      try { sessionStorage.setItem('wvm_vr_hop', '1'); sessionStorage.setItem('aou_vr_hop', '1'); } catch (e) { }
+      /* Dec 1 2026: a link back to this same page (/world/ from /world/?vr=1, /world/?to=beach) never reloads: it moves you inside the running session */
+      try { const u0 = new URL(url, location.href); if (u0.origin === location.origin && u0.pathname.replace(/\/$/, '') === location.pathname.replace(/\/$/, '') && !u0.searchParams.get('v')) { const id = u0.searchParams.get('to'); const pl = id && (this.places || []).find(p => p.id === id); if (pl) this.travel(pl, 'port'); else this.toast('🕶️ You are already here.', 1800); return; }
+        /* another VR page on this site (/world/, /desk/): navigate WITHOUT ending the session, so the browser can hand it to the next page ('sessiongranted'); ending first made that impossible. localStorage aou_xr_hop = 'end' restores the old end-first hop */
+        let endFirst = false; try { endFirst = localStorage.getItem('aou_xr_hop') === 'end'; } catch (e) { }
+        if (!endFirst && u0.origin === location.origin && /^\/(world|desk)(\/|$)/.test(u0.pathname)) { this._navOK = true; this.fade.classList.add('on'); this.fade.textContent = label; setTimeout(() => { location.href = url; }, 350); setTimeout(() => { this._navOK = false; }, 6000); return; } } catch (e) { }
+      /* a portal, door, hotspot or link-place that leaves VR asks first (the VR layer's Leave VR / Stay card); the layer's own travel code sets _leaveOK once you said yes */
+      if (this._xrAsk && !this._leaveOK) { try { this._xrAsk(url, label); return; } catch (e) { } } this._leaveOK = false; this._goLeaving = true;
       const s = this.renderer.xr.getSession(); let done = false; const nav = () => { if (done) return; done = true; location.href = url; };
       if (s) { try { s.addEventListener('end', nav); s.end(); } catch (e) { nav(); } setTimeout(nav, 1200); } else nav();
       return;
