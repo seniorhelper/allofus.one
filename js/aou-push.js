@@ -29,12 +29,15 @@ const reg = async () => { try { return (await navigator.serviceWorker.getRegistr
 /* is this browser subscribed (and saved for this member)? */
 export async function pushSubscribed() { try { const r = await reg(); if (!r) return false; const s = await r.pushManager.getSubscription(); return !!s; } catch (e) { return false; } }
 /* turn on: ask permission, subscribe, save. Returns { ok, msg } */
-export async function pushOn(sb, me) {
+export async function pushOn(sb, me, onWait) {
   const st = pushState(); if (!st.ok) return { ok: false, msg: st.msg };
   if (!sb || !me) return { ok: false, msg: 'Sign in first.' };
   try {
+    /* 2026-12-01: Chrome often hides this request behind a small bell or lock icon in the address bar, so the button looked stuck on 'Turning on'. After 5 seconds we say where to click. */
+    let waitT = 0; if (Notification.permission !== 'granted' && typeof onWait === 'function') waitT = setTimeout(() => { try { onWait(); } catch (e) { } }, 5000);
     const perm = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
-    if (perm !== 'granted') return { ok: false, msg: 'Notifications stay off until you allow them.' };
+    clearTimeout(waitT);
+    if (perm !== 'granted') return fail(sb, me, 'permission: ' + perm, perm === 'denied' ? 'Notifications are blocked for allofus.one in this browser. Click the lock or bell icon at the left of the address bar, set Notifications to Allow, then tap Turn on again.' : 'Your browser did not get an answer. Look for a bell or lock icon at the left of the address bar, choose Allow, then tap Turn on again.');
     const r = await reg(); if (!r) return fail(sb, me, 'no-registration', 'The notification helper could not start. Reload the page and try again.');
     const ready = await Promise.race([navigator.serviceWorker.ready.then(() => true), new Promise(res => setTimeout(() => res(false), 20000))]);
     if (!ready) return fail(sb, me, 'sw-not-ready', 'Still setting up. Keep this page open a few seconds and tap Turn on again.');
@@ -60,17 +63,17 @@ export async function pushOff(sb, me) {
   try { localStorage.setItem('aou_push', '0'); } catch (e) { }
   return { ok: true, msg: 'Notifications are off on this device.' };
 }
-/* the one-time opt-in card on the feed (dismissable; asked again after 14 days if skipped) */
+/* the one-time opt-in card on the feed (dismissable; asked again after 60 days if skipped) */
 export function pushPromptHTML(me) {
   if (!me) return ''; const st = pushState();
-  if (st.why === 'ios-home') { try { if (Date.now() - +(localStorage.getItem('aou_push_skip') || 0) < 14 * 864e5) return ''; } catch (e) { } return `<div class="fl-card push-ask" id="push-ask"><div class="pa-t"><b>Get notifications on your iPhone</b><span>Tap the Share button, then “Add to Home Screen”. Open allofus.one from that new icon and tap Turn on.</span></div><button class="fl-btn sm" data-push-skip>Got it</button></div>`; }
+  if (st.why === 'ios-home') { try { if (Date.now() - +(localStorage.getItem('aou_push_skip') || 0) < 60 * 864e5) return ''; } catch (e) { } return `<div class="fl-card push-ask" id="push-ask"><div class="pa-t"><b>Get notifications on your iPhone</b><span>Tap the Share button, then “Add to Home Screen”. Open allofus.one from that new icon and tap Turn on.</span></div><button class="fl-btn sm" data-push-skip>Got it</button></div>`; }
   if (!st.ok || st.why === 'granted') return '';
-  try { const skip = +(localStorage.getItem('aou_push_skip') || 0); if (Date.now() - skip < 14 * 864e5) return ''; if (localStorage.getItem('aou_push') === '1') return ''; } catch (e) { }
+  try { const skip = +(localStorage.getItem('aou_push_skip') || 0); if (Date.now() - skip < 60 * 864e5) return ''; if (localStorage.getItem('aou_push') === '1') return ''; } catch (e) { }
   return `<div class="fl-card push-ask" id="push-ask"><div class="pa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></div><div class="pa-t"><b>Get a ping on this device</b><span>When someone tags you, comments, reacts, hugs you, messages you or asks to connect. You pick which under Control panel → Notifications.</span></div><div class="pa-b"><button class="fl-btn p sm" data-push-on>Turn on</button><button class="fl-btn sm" data-push-skip>Not now</button></div></div>`;
 }
 export function wirePushPrompt(root, { sb, me, toast }) {
   const c = root.querySelector('#push-ask'); if (!c) return;
-  const on = c.querySelector('[data-push-on]'); if (on) on.onclick = async (e) => { e.target.disabled = true; e.target.textContent = 'Turning on…'; const r = await pushOn(sb, me); toast(r.msg); if (r.ok) c.remove(); else { e.target.disabled = false; e.target.textContent = 'Turn on'; } };
+  const on = c.querySelector('[data-push-on]'); if (on) on.onclick = async (e) => { const btn = e.currentTarget; const tip = c.querySelector('.pa-t span'); btn.disabled = true; btn.textContent = 'Turning on…'; const hint = (m) => { if (tip) { tip.textContent = m; tip.setAttribute('role', 'status'); tip.style.color = '#9a3412'; tip.style.fontWeight = '700'; } }; const r = await pushOn(sb, me, () => { hint('Your browser is asking for permission. Look for a small bell or lock icon at the left of the address bar and choose Allow.'); btn.textContent = 'Waiting for Allow…'; }); toast(r.msg); if (r.ok) c.remove(); else { hint(r.msg); btn.disabled = false; btn.textContent = 'Try again'; } };
   c.querySelector('[data-push-skip]').onclick = () => { try { localStorage.setItem('aou_push_skip', String(Date.now())); } catch (e) { } c.remove(); };
 }
 export const PUSH_CSS = `.push-ask{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-color:#bae6fd;background:linear-gradient(135deg,#f0f9ff,#fff)}.push-ask .pa-ic{width:44px;height:44px;border-radius:14px;background:#0369a1;color:#fff;display:grid;place-items:center;flex:none}.push-ask .pa-t{flex:1;min-width:200px}.push-ask .pa-t b{display:block;font-size:14px}.push-ask .pa-t span{display:block;font:500 12.5px/1.4 var(--ff);color:#475569;margin-top:2px}.push-ask .pa-b{display:flex;gap:6px}

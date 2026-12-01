@@ -47,6 +47,8 @@ const STEPS = [
   { k: 'data', t: 'Your data, your graph', p: 'Download everything in one tap. No ad trackers, never sold, no rage-bait ranking. Visits to our public pages are counted with Google Analytics; nothing inside your account is. Soon: sign your export with your own key so it is verifiable anywhere.', sel: () => 'a.ux-row[href="/?v=mydata"]', href: '/?v=mydata', art: 'data' },
   { k: 'ask', t: 'Ask allofus, any time', p: 'The hand in the corner is the guide. Ask how anything works. Real answers, and it tells you when it is an AI.', sel: () => '#orbit-tab, #orbit', href: '/?v=spark', art: 'ask' }
 ];
+/* 2026-12-01: the three first moves need an account, so visitors get their own last card */ const signedIn = () => { try { return Object.keys(localStorage).some(k => /^sb-.*-auth-token$/.test(k) && localStorage.getItem(k)); } catch (e) { return false; } };
+const END_GUEST = { t: 'That is the tour. Ready to join?', p: 'Joining is free for adults 18+. Tap Join free at the top of the page to make your own page. Or keep looking around:', links: [['/about/', 'How allofus.one works', 'feed'], ['/guides/', 'Read the Lantern Guides', 'groups'], ['/world/', 'Walk the 3D world', 'world']] };
 const END = { t: 'That is the tour. Where to first?', p: 'Three good first moves:' , links: [['/?v=spark', 'Open LIFEspark: your daily spark', 'spark'], ['/?v=circles', 'Set up your audiences', 'circles'], ['/?v=grow', 'Grow your business', 'brand']] };
 
 export const TOUR_CSS = `
@@ -97,7 +99,7 @@ export function startTour2(ctx = {}) {
     else { hole.classList.add('none'); Object.assign(hole.style, { left: '50%', top: '50%', width: '0', height: '0' }); card.style.top = Math.max(10, (vh - ch) / 2) + 'px'; card.style.left = Math.max(12, (vw - cw) / 2) + 'px'; }
   };
   const draw = () => {
-    const last = i >= STEPS.length; const s = last ? END : STEPS[i]; target = last ? null : findEl(s);
+    const last = i >= STEPS.length; const s = last ? (signedIn() ? END : END_GUEST) : STEPS[i]; target = last ? null : findEl(s);
     if (target) { try { target.scrollIntoView({ block: 'center', inline: 'nearest' }); } catch (e) { } }
     const dots = `<div class="tr-dots" aria-hidden="true">${STEPS.map((_, j) => `<i class="${j < i ? 'done' : j === i ? 'on' : ''}"></i>`).join('')}</div>`;
     const body = last
