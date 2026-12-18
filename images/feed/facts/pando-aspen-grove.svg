@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7f0ff"/><stop offset="1" stop-color="#fff7e0"/></linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a55"/><stop offset="1" stop-color="#9c6238"/></linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3e8"/></linearGradient>
+    <g id="tree">
+      <rect x="-14" y="-330" width="28" height="330" rx="10" fill="url(#trunk)"/>
+      <path d="M-14 -250 q8 -6 14 0 M2 -180 q8 -6 12 2 M-14 -110 q8 -6 12 0 M-2 -60 q8 -5 12 2" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-300" rx="9" ry="5" fill="#3a3a46"/>
+      <circle cx="-40" cy="-360" r="54" fill="#ffc531"/><circle cx="34" cy="-380" r="58" fill="#ffb21a"/><circle cx="0" cy="-430" r="56" fill="#ffd24d"/><circle cx="-10" cy="-370" r="40" fill="#ffdb6b"/>
+    </g>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <!-- headline -->
+  <text x="70" y="118" font-family="system-ui, sans-serif" font-size="80" font-weight="800" fill="#7a4a12">One tree,</text>
+  <text x="70" y="200" font-family="system-ui, sans-serif" font-size="80" font-weight="800" fill="#d98a00">a whole forest</text>
+  <!-- ground line and soil cutaway -->
+  <rect x="0" y="660" width="1200" height="240" fill="url(#soil)"/>
+  <path d="M0 650 C 200 640 400 660 600 650 S 1000 640 1200 655 V672 H0Z" fill="#8fcf6a"/>
+  <!-- trees -->
+  <use href="#tree" transform="translate(620 660) scale(.82)"/>
+  <use href="#tree" transform="translate(760 660) scale(.95)"/>
+  <use href="#tree" transform="translate(890 660) scale(.8)"/>
+  <use href="#tree" transform="translate(1020 660) scale(.98)"/>
+  <use href="#tree" transform="translate(1140 660) scale(.84)"/>
+  <use href="#tree" transform="translate(160 660) scale(.72)"/>
+  <use href="#tree" transform="translate(300 660) scale(.86)"/>
+  <use href="#tree" transform="translate(450 660) scale(.74)"/>
+  <!-- one shared root system -->
+  <g fill="none" stroke="#fff1d6" stroke-linecap="round">
+    <path d="M40 760 C 200 730 300 790 450 760 S 700 730 900 770 S 1100 740 1180 760" stroke-width="12"/>
+    <path d="M160 668 C 160 700 170 730 190 742 M300 668 C 300 720 330 760 350 772 M450 668 C 450 720 440 750 450 760 M620 668 C 620 710 640 740 660 746 M760 668 C 760 720 770 750 790 752 M890 668 C 890 710 900 750 900 770 M1020 668 C 1020 710 1040 740 1060 752 M1140 668 C 1140 700 1150 740 1170 758" stroke-width="7"/>
+    <path d="M260 780 C 300 820 360 830 400 850 M700 745 C 720 800 760 820 820 840 M980 760 C 1000 810 1050 830 1100 840" stroke-width="5" opacity=".8"/>
+  </g>
+  <rect x="70" y="800" width="640" height="70" rx="12" fill="#ffffff"/>
+  <text x="96" y="847" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#7a4a12">Over 40,000 trees, one root system</text>
+</svg>

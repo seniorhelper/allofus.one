@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#fff0d6"/></linearGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd08a"/><stop offset="1" stop-color="#f2a65a"/></linearGradient>
+    <linearGradient id="dune2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc06e"/><stop offset="1" stop-color="#e9914a"/></linearGradient>
+    <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c86c9"/><stop offset="1" stop-color="#a6aee0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="1040" cy="130" r="64" fill="#fff4b8"/>
+  <!-- mountains behind -->
+  <path d="M0 560 L120 430 L190 480 L300 330 L380 410 L470 300 L560 420 L640 360 L760 470 L860 340 L960 430 L1060 360 L1200 470 V760 H0Z" fill="url(#mtn)"/>
+  <path d="M300 330 L330 360 L310 365 L290 390 L270 360Z M470 300 L500 335 L480 340 L462 362 L445 330Z M860 340 L885 370 L866 372 L850 392 L836 365Z" fill="#ffffff"/>
+  <!-- dunes -->
+  <path d="M0 640 C 150 600 260 560 380 600 C 470 630 520 660 600 650 L0 900Z" fill="#f7b46b"/>
+  <!-- tall Star Dune -->
+  <path d="M260 900 C 420 760 600 420 760 380 C 860 420 980 640 1200 720 V900Z" fill="url(#dune1)"/>
+  <path d="M760 380 C 720 520 640 700 560 900 H 1200 V720 C 980 640 860 420 760 380Z" fill="#e28c44" opacity=".55"/>
+  <path d="M0 900 C 140 780 280 720 420 760 C 520 790 600 840 660 900Z" fill="url(#dune2)"/>
+  <!-- ripples -->
+  <g fill="none" stroke="#ffe2b3" stroke-width="5" stroke-linecap="round" opacity=".8">
+    <path d="M100 850 C 180 810 260 800 330 815"/><path d="M160 880 C 240 850 320 845 400 860"/><path d="M820 720 C 880 740 940 770 1000 790"/>
+  </g>
+  <!-- tiny hiker on the crest for scale -->
+  <g transform="translate(752 372)">
+    <circle cx="0" cy="-30" r="6" fill="#2c3e8f"/>
+    <path d="M-6 -24 L6 -24 L5 -8 L-5 -8Z" fill="#e8445a"/>
+    <path d="M-4 -8 L-7 4 M4 -8 L7 4" stroke="#2c3e8f" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- height marker -->
+  <g stroke="#2c3e8f" stroke-width="5" stroke-linecap="round">
+    <path d="M1100 380 V 880"/><path d="M1080 380 H 1120 M1080 880 H 1120"/>
+  </g>
+  <path d="M790 380 H 1080" stroke="#2c3e8f" stroke-width="3" stroke-dasharray="4 12" stroke-linecap="round"/>
+  <rect x="955" y="595" width="130" height="66" rx="10" fill="#ffffff"/>
+  <text x="1020" y="641" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#2c3e8f">750 ft</text>
+  <!-- headline -->
+  <text x="70" y="130" font-family="system-ui, sans-serif" font-size="44" font-weight="700" fill="#16336e">North America's tallest dunes</text>
+  <text x="70" y="214" font-family="system-ui, sans-serif" font-size="80" font-weight="800" fill="#c2410c">are in Colorado</text>
+</svg>

@@ -68,7 +68,9 @@ export const UX_GROUPS = [
     ['/?v=panel', 'Control panel', 'sliders', '#3b82f6', 'Settings, privacy and your data'],
     ['/?v=inbox', 'Inbox', 'inbox', '#14b8a6', 'Everything waiting on you'],
     ['/?v=notif', 'Alerts', 'bell', '#f97316', 'Tags, comments and reactions'],
-    ['/?v=mydata', 'Your data', 'shield', '#3b82f6', 'Download or delete your data']] },
+    ['/?v=mydata', 'Your data', 'shield', '#3b82f6', 'Download or delete your data'],
+    ['/?v=recipe', 'Feed recipe', 'sliders', '#0369a1', 'Change, save and share your feed'],
+    ['/install/', 'Install the app', 'phone', '#16a34a', 'Add it to your phone or computer']] },
   { k: 'connect', n: 'Connect', c: '#ec4899', items: [
     ['/?v=conn', 'Connections', 'users', '#ec4899', 'Requests and your people'],
     ['/?v=circles', 'Audiences', 'users', '#7c3aed', 'Family, Inner Tribe, Professional, Local'],
@@ -82,6 +84,7 @@ export const UX_GROUPS = [
     ['/?v=brand', 'My brand', 'brand', '#6366f1', 'Free Brand pages with real SEO'],
     ['/?v=grow', 'Grow your business', 'rocket', '#0ea5e9', 'Listings, press releases, 60-second lead follow-up'],
     ['/?v=marketing', 'Marketing dash', 'chart', '#16a34a', 'Page views, followers, reach and your ads'],
+    ['/?v=makers', 'Meet the Makers', 'users', '#db2777', 'Browse and search the makers'],
     ['/spark-studio/', 'Spark Studio', 'star', '#db2777', 'Makers keep 100% of fan tips'],
     ['/spark-studio/tools/', 'Free maker tools', 'video', '#FF2E93', 'Hooks, scripts, captions: by MADWACKD Studio'],
     ['/lift/', 'LIFEspark Lift', 'rocket', '#f97316', 'Get found, get leads'],
@@ -130,7 +133,7 @@ export function uxMoreHTML(me) {
   const tile = (h, n, i, c, gc, attr = '') => `<a class="mo-t" href="${h}" ${attr} style="--c:${c};--g:${gc}">${emb(i, c, gc)}<span>${esc(n)}</span></a>`;
   const btn = (data, n, i, c) => `<button class="mo-t" ${data} style="--c:${c};--g:#64748b">${emb(i, c, '#64748b')}<span>${esc(n)}</span></button>`;
   const groups = UX_GROUPS.map(g => `<section class="mo-sec" style="--g:${g.c}"><h4>${esc(g.n)}</h4><div class="mo-grid">${g.items.map(([h, n, i, c]) => tile(h, n, i, c, g.c)).join('')}</div></section>`).join('');
-  const acct = `<section class="mo-sec" style="--g:#64748b"><h4>Help &amp; account</h4><div class="mo-grid">${tile('/?v=search', 'Search', 'search', '#0369a1', '#64748b')}${tile('/?tour=1', 'Take the tour', 'star', '#0ea5e9', '#64748b')}${btn('data-mo-new', "What's new", 'flag', '#7c3aed')}${btn('data-invite', 'Invite friends', 'invite', '#16a34a')}${me && me.isAdmin ? tile('/?v=admin', 'Admin', 'shield', '#16a34a', '#16a34a', 'data-adm') : ''}${tile('/mission/', 'Mission', 'flag', '#e11d48', '#64748b')}${btn('data-mo-bug', 'Report a bug', 'bug', '#ef4444')}${btn('data-mo-help', 'Help · Orbit', 'help', '#0ea5e9')}${me ? btn('data-mo-out', 'Sign out', 'out', '#64748b') : ''}</div></section>`;
+  const acct = `<section class="mo-sec" style="--g:#64748b"><h4>Help &amp; account</h4><div class="mo-grid">${tile('/?v=search', 'Search', 'search', '#0369a1', '#64748b')}${tile('/?tour=1', 'Take the tour', 'star', '#0ea5e9', '#64748b')}${btn('data-mo-new', "What's new", 'flag', '#7c3aed')}${btn('data-invite', 'Invite people', 'invite', '#16a34a')}${me && me.isAdmin ? tile('/?v=admin', 'Admin', 'shield', '#16a34a', '#16a34a', 'data-adm') : ''}${tile('/mission/', 'Mission', 'flag', '#e11d48', '#64748b')}${btn('data-mo-bug', 'Report a bug', 'bug', '#ef4444')}${btn('data-mo-help', 'Help · Orbit', 'help', '#0ea5e9')}${me ? btn('data-mo-out', 'Sign out', 'out', '#64748b') : ''}</div></section>`;
   return groups + acct;
 }
 
@@ -181,6 +184,7 @@ export const UX_CSS = `
 .fl .fl-top nav.ux-tiles>button.on::after{content:"";position:absolute;left:30%;right:30%;bottom:1px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--c),var(--g))}
 .fl .fl-top nav.ux-tiles .ux-boost .ux-em{background:linear-gradient(135deg,#1e3a8a,#7c3aed) padding-box,linear-gradient(135deg,#38f0ff,#f97316) border-box;color:#fff}
 .fl .fl-top nav.ux-tiles .ux-boost .l{color:#9ff6ff}
+.fl .fl-top nav.ux-tiles .ux-build .l,.fl .fl-top nav.ux-tiles .ux-boost .l{font-size:10px;letter-spacing:-.15px}
 .fl .fl-top nav.ux-tiles .badge{position:absolute;top:2px;left:calc(50% + 8px);right:auto;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#ff3b5c;color:#fff;font:900 10px/18px Poppins,Arial;text-align:center;box-shadow:0 0 0 2px #0b1a3a}
 @media(max-width:1180px){.fl .fl-top nav.ux-tiles .l{font-size:10.5px}.fl .fl-top nav.ux-tiles .ux-em{width:32px;height:32px}}
 /* phones and tablets: one swipeable strip with fading edges */
@@ -199,7 +203,7 @@ export const UX_CSS = `
 .ux-row .ux-em{width:36px;height:36px}
 .ux-row .tx{display:flex;flex-direction:column;min-width:0;gap:1px}
 .ux-row .tx b{font:700 13.5px/1.2 Poppins,Arial;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ux-row .tx small{font:500 11.5px/1.25 Poppins,Arial;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ux-row .tx small{font:500 11.5px/1.25 Poppins,Arial;color:#475569;white-space:normal;overflow-wrap:anywhere}
 .fl .rail.ux-rail .x{position:absolute;top:50%;right:8px;transform:translateY(-50%);display:none;color:#64748b;font-size:12px}
 .fl .rail.ux-rail.edit .x{display:block}
 .fl .rail.ux-rail button.add{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:6px;margin:8px 6px 0;min-height:42px;border:1.5px dashed #cbd5e1;border-radius:12px!important;color:#0369a1;font:700 12.5px Poppins,Arial;cursor:pointer}

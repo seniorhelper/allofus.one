@@ -39,7 +39,7 @@ export const COURSE_TEMPLATES = [
       ['Day 27 · Listening day', 'Watch a short beginner video or show with Spanish subtitles. Write down five new words.', yt('easy Spanish street interviews beginner'), ''],
       ['Day 28 · Review week 4', 'Questions, directions, weather, likes, routine: say a sentence for each.', '', ''],
       ['Day 29 · Your first conversation', 'Put it together: greet, introduce yourself, ask how they are, talk about your day, say goodbye.', '', 'Have a 3-minute chat with a Spanish speaker, a friend learning too, or out loud.'],
-      ['Day 30 · Celebrate and plan next', 'Look back at day 1. Pick what comes next: past tense, a weekly conversation group, or a daily app streak.', '', 'Share your progress with a friend on allofus.one.']
+      ['Day 30 · Celebrate and plan next', 'Look back at day 1. Pick what comes next: past tense, a weekly conversation group, or a daily app streak.', '', 'Share your progress with a connection on allofus.one.']
     ]
   },
   {

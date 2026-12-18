@@ -190,7 +190,7 @@ function resolveType(sniffed, declared, name) {
   if (sniffed === 'ole') { const map = { doc: 'application/msword', xls: 'application/vnd.ms-excel', ppt: 'application/vnd.ms-powerpoint' }; return map[ext] ? { mime: map[ext] } : { bad: 'That file type is not allowed here.' }; }
   if (sniffed === 'text') { if (ext === 'csv' || d === 'text/csv') return { mime: 'text/csv' }; return { mime: 'text/plain' }; }
   if (sniffed === 'image/heic') return { bad: 'HEIC photos cannot be checked here. On iPhone choose "Most Compatible" (Settings → Camera → Formats) or share the photo as JPEG.' };
-  if (sniffed === 'unknown') return { bad: 'We could not recognise that file. Photos (JPG, PNG, WebP, GIF), MP4 videos and PDFs work.' };
+  if (sniffed === 'unknown') return { bad: 'We could not recognize that file. Photos (JPG, PNG, WebP, GIF), MP4 videos and PDFs work.' };
   return { mime: sniffed };
 }
 

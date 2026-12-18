@@ -2,15 +2,17 @@
 
 > allofus.one is a free social network for adults 18+, built in Denver, Colorado. The feed shows posts newest first by default, with no hidden ranking algorithm. Members get a personal page, free Brand pages for businesses, communities called Constellations, live chat Rooms, free video calls, a private LIFEboard for goals and habits, and an optional 3D world that also works in VR headsets, all on one account in the web browser.
 
-Last updated: 2026-12-01
+Last updated: 2026-12-18
 
 ## Key facts
 - Adults 18+ only. Sign-up asks for a date of birth, and every member does a one-time selfie age check that runs on their own device (the picture is not uploaded). Accounts flagged as under 18 are held until a person reviews them.
 - Feed order is the member's choice: New (newest first, no ranking, the default), Top (most reactions and comments) or Hot (the published Reddit formula). Each option is explained on screen.
+- Feed recipe: every rule behind a member's feed (order, topics, muted members, reposts, audience and official posts) is written on one page the member can read, change, save as a file and share as a link. Recipes are saved on the member's own device. They do not yet move to other networks. Details: https://allofus.one/your-feed/
+- Install: allofus.one installs as a web app on phones, tablets and computers from the browser, with no app store. Steps: https://allofus.one/install/
 - Audiences: members choose who sees a post (for example Family, Inner Tribe, Professional or Local). Audiences were called Circles before 2026-11-22.
 - Safety: posts, comments, rooms and Global Match listings are screened for slurs and harassment; every post, comment, message and profile can be reported to a human moderation queue; child-safety reports go to NCMEC. Adults and minors can never message, connect or call.
 - Ads: rare, labeled Sponsored, reviewed by a person, never targeted by tracking (only city, the Constellation being read and pages followed). Every ad has "Why this ad?", "Hide ads like this" and "Turn ads off".
-- Analytics: Google Analytics 4 counts visits on public pages only, with Google signals and ad personalization off and page addresses sent without query strings. Nothing inside a signed-in account is measured. Details: https://allofus.one/privacy/
+- Analytics: Google Analytics 4 counts visits on public pages only and only while the visitor is signed out, with Google signals and ad personalization off and page addresses sent without query strings. It does not load for signed-in members, and nothing inside an account is measured. Details: https://allofus.one/privacy/
 - Free: membership, the feed, your page, Brand pages, Constellations, Rooms, Unity Call video, Global Match, Glimmers, the LIFEboard and the 3D world. Paid: LIFEspark Lift marketing packages and ad placements for businesses.
 - Your data: download everything you posted as one file, or delete your account yourself from the Control panel.
 - allofus.one never holds or touches money that members send each other and takes no cut; Spark Studio tips go straight to the maker's own Venmo, PayPal or Cash App.
@@ -27,6 +29,9 @@ Last updated: 2026-12-01
 - https://allofus.one/ : the feed (app; needs JavaScript and an account)
 - https://allofus.one/about/ : what allofus.one is, who it is for, the rules and an FAQ
 - https://allofus.one/mission/ : the founder's mission and story
+- https://allofus.one/your-feed/ : how the feed is ordered and the controls each member holds (the feed recipe)
+- https://allofus.one/makers/ : Meet the Makers, the directory of people who make things here, and how to become one
+- https://allofus.one/install/ : how to install allofus.one as a web app on each device
 - https://allofus.one/constellations/ : communities, twelve genres, the ten buy, sell, trade and free boards
 - https://allofus.one/chat/ : Rooms, live text chat
 - https://allofus.one/match/ : Global Match, "I need / I have" matching for items and services
@@ -53,6 +58,10 @@ Last updated: 2026-12-01
 - [Facebook alternatives: an honest comparison by what you actually use it for](https://allofus.one/guides/facebook-alternatives/) (2026-11-23)
 - [Is age verification safe? What each method collects and what to ask first](https://allofus.one/guides/is-age-verification-safe/) (2026-11-23)
 - [Social media for seniors: a plain starting guide](https://allofus.one/guides/social-media-for-seniors/) (2026-11-23)
+- [How to control what you see on social media](https://allofus.one/guides/control-what-you-see-on-social-media/) (2026-12-18)
+- [How to grow as a small creator on a new platform](https://allofus.one/guides/grow-as-a-small-creator/) (2026-12-18)
+- [How to install a web app on your phone (iPhone and Android)](https://allofus.one/guides/install-web-app-on-phone/) (2026-12-18)
+- [Data portability: can you take your social media with you?](https://allofus.one/guides/social-media-data-portability/) (2026-12-18)
 
 ## Founder
 - Zachary Tye Wennstedt: https://zacharytyewennstedt.com/

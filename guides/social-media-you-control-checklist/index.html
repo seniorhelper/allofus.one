@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vPJ6g9XI/iV3AsE/2QTJYho6J6vxsKCFIpFQo9PYnbM=' 'sha256-Ows9u/7ZWfFnoK/Ro9OYiQOJwe/TJC4y5Afm4VrmcsY=' 'sha256-y192i3bZUKC0sv81nR+fymkxiBxjQQgtstN1huCMTxE=' https://www.googletagmanager.com; style-src 'self' 'sha256-riGB1wuSlt1LH/P4g9OC0zVSbRTpv2fOqr+V/cgZYwY='; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vPJ6g9XI/iV3AsE/2QTJYho6J6vxsKCFIpFQo9PYnbM=' 'sha256-nKh2+9ptW3Fe4jecklEWHcyuOyDVHDZXbD4JLQkEFtk=' 'sha256-y192i3bZUKC0sv81nR+fymkxiBxjQQgtstN1huCMTxE=' https://www.googletagmanager.com; style-src 'self' 'sha256-+l9PyCmyBfVo0L1w4YXN23a4DUIRJE21jEU/fxTGTFE='; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Social Media You Control: A Plain-English Checklist</title>
 <meta name="description" content="Ten questions that show whether a social network gives you real control: your feed, your data, ads, messages, safety and leaving. Use it on any app.">
 <link rel="canonical" href="https://allofus.one/guides/social-media-you-control-checklist/">
 <link rel="icon" href="/images/favicon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="article"><meta property="og:site_name" content="allofus.one">
 <meta property="og:title" content="Social Media You Control: A Plain-English Checklist"><meta property="og:description" content="Ten questions that show whether a social network gives you real control: your feed, your data, ads, messages, safety and leaving. Use it on any app.">
@@ -17,8 +18,8 @@
 <meta name="theme-color" content="#06101f">
 <script>(function(){try{var t=localStorage.getItem('guides-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <!-- GA4 (G-XS9QVQFTYM): same tag pattern as the live worldvrmall.com pages. -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XS9QVQFTYM"></script>
-<script>window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag("js",new Date());gtag("config","G-XS9QVQFTYM",{page_location:location.origin+location.pathname,allow_google_signals:false,allow_ad_personalization_signals:false});document.addEventListener("click",function(t){var e=t.target&&t.target.closest&&t.target.closest('a[href^="tel:"]');e&&gtag("event","phone_click",{link_text:(e.textContent||"").trim().slice(0,60),page_path:location.pathname})},!0);</script>
+
+<script>/* Google Analytics on signed-out public pages only: never loads with a stored session, and switches itself off the moment someone signs in (see /privacy/#services). */(function(){var ID='G-XS9QVQFTYM';function signed(){try{return Object.keys(localStorage).some(function(k){return /^sb-.*-auth-token$/.test(k)&&localStorage.getItem(k);});}catch(e){return true;}}if(signed()||!/(^|\.)allofus\.one$/.test(location.hostname))return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config',ID,{page_location:location.origin+location.pathname,allow_google_signals:false,allow_ad_personalization_signals:false});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);var t=setInterval(function(){if(signed()){window['ga-disable-'+ID]=true;clearInterval(t);}},1500);document.addEventListener('click',function(ev){var e=ev.target&&ev.target.closest&&ev.target.closest('a[href^="tel:"]');if(e&&!signed())gtag('event','phone_click',{link_text:(e.textContent||'').trim().slice(0,60),page_path:location.pathname});},true);})();</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -78,12 +79,57 @@
     "@id": "https://allofus.one/#org"
    },
    "datePublished": "2026-11-22",
-   "dateModified": "2026-11-22",
+   "dateModified": "2026-12-18",
    "mainEntityOfPage": "https://allofus.one/guides/social-media-you-control-checklist/",
    "inLanguage": "en-US",
-   "wordCount": 740,
+   "wordCount": 967,
    "articleSection": "Lantern Guides",
    "keywords": "social media you control, privacy first social network, social media control checklist"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many yeses should a social network get?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Seven or more out of ten is a good sign that you, not the app, are in charge. Fewer than four usually means the app decides what you see and how your data is used."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it mean to take your people with you?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means your connections can follow you to a new app. Most networks let you download a list of your connections, but each follow stays on the old network, so people usually have to be invited again. Our data portability guide explains why and what open designs do differently."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a newest-first feed always better?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for everyone. The point is choice: you should be able to pick newest first and have it stay that way. Some people prefer a ranked feed for busy accounts, and that is fine when it is your pick."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I tell whether an app sells my data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Read the privacy policy for the words sell, share and targeted advertising. In some US states, such as Colorado, the law also gives residents the right to opt out of their data being sold or used for targeted advertising."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does allofus.one pass its own checklist?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nine of the ten answers are yes. The tenth, leaving with your people, is partly: your export includes your connections and can be signed with an identity key you hold, but other apps cannot import them automatically yet."
+     }
+    }
+   ]
   }
  ]
 }
@@ -217,8 +263,10 @@ table.stack td.num{white-space:normal}}
 .toc-side .tt{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 .4rem .6rem}
 .toc-mob{display:none}.prose{margin:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.progress{display:none!important}}
-@media print{header.site nav,.theme,.cta,.toc-side,.toc-mob,.related,.progress{display:none}.hero{background:none;color:#000}.hero *{color:#000!important}.art{display:none}}</style>
-<meta property="og:image:alt" content="allofus.one logo: All of us. One world."><meta name="twitter:title" content="Social Media You Control: A Plain-English Checklist"><meta name="twitter:description" content="Ten questions that show whether a social network gives you real control: your feed, your data, ads, messages, safety and leaving. Use it on any app."></head>
+@media print{header.site nav,.theme,.cta,.toc-side,.toc-mob,.related,.progress{display:none}.hero{background:none;color:#000}.hero *{color:#000!important}.art{display:none}}
+.lead-art{margin:0 0 1.6rem}.lead-art img{display:block;width:100%;height:auto;border-radius:var(--r);border:1px solid var(--line);background:var(--surface)}
+.sig{display:flex;align-items:center;justify-content:center;gap:8px;padding:18px 0 22px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif}.sig a{color:var(--ink);text-decoration:none;font-weight:700;display:inline-flex;align-items:center;min-height:44px}.heart{color:#e11d48;font-size:18px;animation:beat 1.2s ease-in-out infinite;display:inline-block}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.heart{animation:none}}</style>
+<meta property="og:image:alt" content="allofus.one logo: All of us. One world."><meta name="twitter:title" content="Social Media You Control: A Plain-English Checklist"><meta name="twitter:description" content="Ten questions that show whether a social network gives you real control: your feed, your data, ads, messages, safety and leaving. Use it on any app."><meta name="twitter:image" content="https://allofus.one/images/allofus-share-logo.jpg"><meta name="twitter:image:alt" content="allofus.one logo: All of us. One world."></head>
 <body>
 <div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to the content</a>
@@ -231,16 +279,16 @@ table.stack td.num{white-space:normal}}
 <p class="kicker">Lantern Guides</p>
 <h1>Social media you control: a plain-English checklist</h1>
 <p class="dek">Ten questions that show whether a social network gives you real control: your feed, your data, ads, messages, safety and leaving. Use it on any app.</p>
-<ul class="meta"><li>By <a href="#author">Zachary Tye Wennstedt</a></li><li>Updated <time datetime="2026-11-22">November 22, 2026</time></li><li>3 min read</li></ul>
+<ul class="meta"><li>By <a href="#author">Zachary Tye Wennstedt</a></li><li>Updated <time datetime="2026-12-18">December 18, 2026</time></li><li>4 min read</li></ul>
 </div><svg class="art art-checklist" viewBox="0 0 400 300" aria-hidden="true" focusable="false"><circle cx="275" cy="134" r="2.0" class="star t0"/><circle cx="278" cy="174" r="1.2" class="star t1"/><circle cx="380" cy="156" r="1.6" class="star t2"/><circle cx="348" cy="166" r="0.9" class="star t0"/><circle cx="349" cy="83" r="1.3" class="star t1"/><circle cx="148" cy="203" r="1.8" class="star t2"/><circle cx="314" cy="194" r="1.6" class="star t0"/><circle cx="211" cy="144" r="1.4" class="star t1"/><circle cx="8" cy="141" r="1.6" class="star t2"/><circle cx="271" cy="61" r="1.6" class="star t0"/><circle cx="366" cy="202" r="1.8" class="star t1"/><circle cx="60" cy="21" r="1.5" class="star t2"/><circle cx="319" cy="27" r="1.2" class="star t0"/><circle cx="112" cy="97" r="1.5" class="star t1"/><circle cx="3" cy="108" r="1.6" class="star t2"/><circle cx="160" cy="147" r="0.7" class="star t0"/><circle cx="349" cy="93" r="0.8" class="star t1"/><circle cx="338" cy="32" r="1.0" class="star t2"/><circle cx="292" cy="53" r="2.0" class="star t0"/><circle cx="379" cy="32" r="1.5" class="star t1"/><circle cx="364" cy="57" r="1.5" class="star t2"/><circle cx="16" cy="6" r="1.1" class="star t0"/><circle cx="299" cy="177" r="1.1" class="star t1"/><circle cx="182" cy="25" r="1.9" class="star t2"/><circle cx="231" cy="61" r="1.3" class="star t0"/><circle cx="212" cy="159" r="1.4" class="star t1"/><circle cx="292" cy="199" r="1.2" class="star t2"/><circle cx="238" cy="58" r="1.4" class="star t0"/>
 <g class="float"><rect x="112" y="40" width="176" height="226" rx="14" class="s1 f0"/><rect x="164" y="30" width="72" height="22" rx="8" class="s2 f1"/>
 <rect x="134" y="78" width="26" height="26" rx="6" class="s2"/><path d="M139 91 l7 7 l12 -14" class="s3 tick"/><rect x="172" y="84" width="92" height="6" rx="3" class="f1"/><rect x="172" y="94" width="60" height="5" rx="2.5" class="f1"/><rect x="134" y="124" width="26" height="26" rx="6" class="s2"/><path d="M139 137 l7 7 l12 -14" class="s3 tick"/><rect x="172" y="130" width="70" height="6" rx="3" class="f1"/><rect x="172" y="140" width="74" height="5" rx="2.5" class="f1"/><rect x="134" y="170" width="26" height="26" rx="6" class="s2"/><path d="M139 183 l7 7 l12 -14" class="s3 tick"/><rect x="172" y="176" width="92" height="6" rx="3" class="f1"/><rect x="172" y="186" width="60" height="5" rx="2.5" class="f1"/><rect x="134" y="216" width="26" height="26" rx="6" class="s2"/><rect x="172" y="222" width="70" height="6" rx="3" class="f1"/><rect x="172" y="232" width="74" height="5" rx="2.5" class="f1"/></g>
 <g class="lantern"><path d="M322 96 c-16 0 -22 18 -22 32 c0 18 10 30 22 30 c12 0 22 -12 22 -30 c0 -14 -6 -32 -22 -32z" class="s3 f3o"/><path d="M314 92 h16 M322 158 v8" class="s3"/></g></svg></div></section>
 <div class="layout">
-<aside class="toc-side" aria-label="On this page"><p class="tt">On this page</p><ol class="toc-list"><li><a href="#why-do-so-many-people-feel-they-have-no-control">Why do so many people feel they have no control?</a></li><li><a href="#the-ten-question-checklist">The ten-question checklist</a></li><li><a href="#how-does-allofus-one-score-on-its-own-checklist">How does allofus.one score on its own checklist?</a></li></ol></aside>
+<aside class="toc-side" aria-label="On this page"><p class="tt">On this page</p><ol class="toc-list"><li><a href="#why-do-so-many-people-feel-they-have-no-control">Why do so many people feel they have no control?</a></li><li><a href="#the-ten-question-checklist">The ten-question checklist</a></li><li><a href="#how-does-allofus-one-score-on-its-own-checklist">How does allofus.one score on its own checklist?</a></li><li><a href="#faq">Questions people ask</a></li></ol></aside>
 <article class="prose reveal">
 <div class="answer"><span class="k">Short answer</span><p>A social network gives you real control when you choose what your feed shows, can download everything you posted, are not tracked for ads, decide who can message you, can report and block with a person reviewing reports, and can delete your account yourself. The ten yes-or-no questions below test any app.</p></div>
-<details class="toc-mob"><summary>On this page (3 sections)</summary><ol class="toc-list"><li><a href="#why-do-so-many-people-feel-they-have-no-control">Why do so many people feel they have no control?</a></li><li><a href="#the-ten-question-checklist">The ten-question checklist</a></li><li><a href="#how-does-allofus-one-score-on-its-own-checklist">How does allofus.one score on its own checklist?</a></li></ol></details>
+<details class="toc-mob"><summary>On this page (4 sections)</summary><ol class="toc-list"><li><a href="#why-do-so-many-people-feel-they-have-no-control">Why do so many people feel they have no control?</a></li><li><a href="#the-ten-question-checklist">The ten-question checklist</a></li><li><a href="#how-does-allofus-one-score-on-its-own-checklist">How does allofus.one score on its own checklist?</a></li><li><a href="#faq">Questions people ask</a></li></ol></details>
 
 <p>Most people feel they've lost control of their online lives, and the numbers back that up. This checklist turns "control" into ten plain questions you can ask of any app, including ours.</p>
 
@@ -259,7 +307,7 @@ table.stack td.num{white-space:normal}}
 <p>Answer yes or no for any app you use. Seven or more yeses is a good sign. Fewer than four, and you're mostly the product.</p>
 <h3>Your feed</h3>
 <ol class="checks">
-<li><strong>Can you see only the people you follow, newest first, and keep it that way?</strong> A setting that resets itself doesn't count. (More in <a href="/guides/chronological-feed-vs-algorithm/">chronological vs ranked feeds</a>.)</li>
+<li><strong>Can you see only the people you follow, newest first, and keep it that way?</strong> A setting that resets itself doesn't count. (More in <a href="/guides/chronological-feed-vs-algorithm/">chronological vs ranked feeds</a> and <a href="/guides/control-what-you-see-on-social-media/">how to control what you see on social media</a>.)</li>
 <li><strong>Is it clear why each post is there?</strong> Suggested and sponsored posts should be labeled.</li>
 </ol>
 <h3>Your data</h3>
@@ -280,7 +328,7 @@ table.stack td.num{white-space:normal}}
 </ol>
 <h3>Leaving</h3>
 <ol class="checks c10" start="10">
-<li><strong>Could you leave tomorrow and take your people with you?</strong> If your contacts and posts are locked in, the app has more control than you do.</li>
+<li><strong>Could you leave tomorrow and take your people with you?</strong> If your contacts and posts are locked in, the app has more control than you do. (Why followers are the hard part: <a href="/guides/social-media-data-portability/">data portability, explained</a>. Weighing a move? See our <a href="/guides/facebook-alternatives/">honest comparison of Facebook alternatives</a>.)</li>
 </ol>
 
 <h2 id="how-does-allofus-one-score-on-its-own-checklist">How does allofus.one score on its own checklist?</h2>
@@ -294,26 +342,28 @@ table.stack td.num{white-space:normal}}
 <tr><th scope="row">7. Message requests</th><td><span class="yes">Yes.</span> Chat unlocks on a mutual yes; strangers' messages arrive as requests.</td></tr>
 <tr><th scope="row">8. Report, block, human review</th><td><span class="yes">Yes.</span> Report on every post, comment, message, picture and profile; block from any profile; a real person reviews reports.</td></tr>
 <tr><th scope="row">9. Clear age rules</th><td><span class="yes">Yes.</span> Adults 18 and over only: a private date of birth at sign-up and a one-time on-device selfie age check (<a href="/guides/adults-only-social-network/">how it works</a>).</td></tr>
-<tr><th scope="row">10. Leave with your people</th><td><span class="part">Partly.</span> Your export includes your connections, but other apps can't import them automatically yet. An import tool and a portable handle are planned, not live.</td></tr>
+<tr><th scope="row">10. Leave with your people</th><td><span class="part">Partly.</span> Your export includes your connections and can be signed with an identity key you hold, but other apps can't import them automatically yet. An import tool and a portable handle are planned, not live.</td></tr>
 </tbody></table></div>
 <p>Sources: our <a href="/mission/">mission page</a>, <a href="/community-rules/">community rules</a> and <a href="/privacy/">privacy policy</a>. If anything here stops being true, this page gets updated.</p>
 
+<section class="faq" aria-labelledby="faq"><h2 id="faq">Questions people ask</h2><details><summary>How many yeses should a social network get?</summary><p>Seven or more out of ten is a good sign that you, not the app, are in charge. Fewer than four usually means the app decides what you see and how your data is used.</p></details><details><summary>What does it mean to take your people with you?</summary><p>It means your connections can follow you to a new app. Most networks let you download a list of your connections, but each follow stays on the old network, so people usually have to be invited again. Our <a href="/guides/social-media-data-portability/">data portability guide</a> explains why and what open designs do differently.</p></details><details><summary>Is a newest-first feed always better?</summary><p>Not for everyone. The point is choice: you should be able to pick newest first and have it stay that way. Some people prefer a ranked feed for busy accounts, and that is fine when it is your pick.</p></details><details><summary>How can I tell whether an app sells my data?</summary><p>Read the privacy policy for the words sell, share and targeted advertising. In some US states, such as <a href="https://coag.gov/resources/data-privacy/">Colorado</a>, the law also gives residents the right to opt out of their data being sold or used for targeted advertising.</p></details><details><summary>Does allofus.one pass its own checklist?</summary><p>Nine of the ten answers are yes. The tenth, leaving with your people, is partly: your export includes your connections and can be signed with an identity key you hold, but other apps cannot import them automatically yet.</p></details></section>
 <section class="cta" aria-labelledby="join-h">
 <h2 id="join-h">Try a feed you control</h2>
 <p>allofus.one is free, for adults 18 and over, with a newest-first feed from people you choose, no ad tracking, and a one-tap export of everything you post.</p>
 <div class="btns"><a class="btn p" href="/" data-cta="join">Join allofus.one free</a><a class="btn g" href="/mission/" data-cta="mission">Read our promises</a></div>
 </section>
 <aside class="author" id="author" aria-label="About the author"><div class="avatar" aria-hidden="true">ZW</div>
-<div><p><strong>Zachary Tye Wennstedt</strong></p><p class="role">Founder of allofus.one</p><p>Zach grew up in Boulder, Colorado, and has built websites and grown businesses from Denver since 2012 through Eye To Ad Media. He built allofus.one as social media controlled by the people who use it.</p><p>Published <time datetime="2026-11-22">November 22, 2026</time> · Updated <time datetime="2026-11-22">November 22, 2026</time>. <a class="more" href="https://zacharytyewennstedt.com/">More about Zach</a></p></div></aside>
+<div><p><strong>Zachary Tye Wennstedt</strong></p><p class="role">Founder of allofus.one</p><p>Zach grew up in Boulder, Colorado, and has built websites and grown businesses from Denver since 2012 through Eye To Ad Media. He built allofus.one as social media controlled by the people who use it.</p><p>Published <time datetime="2026-11-22">November 22, 2026</time> · Updated <time datetime="2026-12-18">December 18, 2026</time>. <a class="more" href="https://zacharytyewennstedt.com/">More about Zach</a></p></div></aside>
 </article></div>
 <section class="related" aria-labelledby="rel-h"><h2 id="rel-h">More Lantern Guides</h2>
-<ul class="cards"><li class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3><a href="/guides/chronological-feed-vs-algorithm/">Chronological vs ranked feeds: what changes when no algorithm picks your posts</a></h3><p>What really changes day to day when no algorithm picks your posts: what you gain, what you lose, and how to make a newest-first feed work for you.</p><p class="cm">3 min read · Updated <time datetime="2026-11-22">November 22, 2026</time></p></li><li class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><h3><a href="/guides/download-your-social-media-data/">How to download your social media data before you leave a platform</a></h3><p>Step-by-step: download your data from Instagram, Facebook, X and YouTube before you leave, what each export includes, and how to keep it safe.</p><p class="cm">4 min read · Updated <time datetime="2026-11-22">November 22, 2026</time></p></li><li class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg><h3><a href="/guides/adults-only-social-network/">An adults-only social network: how age checks and reports work</a></h3><p>How an 18+ social network keeps minors out: a private date of birth, a one-time on-device selfie age check, human-read reports, and the honest limits.</p><p class="cm">6 min read · Updated <time datetime="2026-11-22">November 22, 2026</time></p></li></ul></section>
+<ul class="cards"><li class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><h3><a href="/guides/control-what-you-see-on-social-media/">How to control what you see on social media</a></h3><p>How to control what you see on social media: following-only feeds, muted words, Not interested, resets and ad settings on each app, plus a 15-minute tune-up.</p><p class="cm">10 min read · Updated <time datetime="2026-12-18">December 18, 2026</time></p></li><li class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><h3><a href="/guides/social-media-data-portability/">Data portability: can you take your social media with you?</a></h3><p>What social media data portability means, the laws behind it, what export tools give you, why followers rarely move, and how portable identities work.</p><p class="cm">9 min read · Updated <time datetime="2026-12-18">December 18, 2026</time></p></li><li class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3><a href="/guides/facebook-alternatives/">Facebook alternatives: an honest comparison by what you actually use it for</a></h3><p>Looking for Facebook alternatives? Compare Bluesky, Mastodon, Nextdoor, MeWe, Discord, Signal and allofus.one by what you use Facebook for.</p><p class="cm">4 min read · Updated <time datetime="2026-11-23">November 23, 2026</time></p></li></ul></section>
 </main>
 <footer class="site"><div class="in">
 <p>allofus.one is built and run by <a href="https://eyetoad.com">Eye To Ad Media</a>, Denver, Colorado. Call <a href="tel:+18004818638">1-800-481-8638</a>.</p>
 <ul><li><a href="/guides/">Lantern Guides</a></li><li><a href="/mission/">Mission</a></li><li><a href="/community-rules/">Community rules</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/accessibility/">Accessibility</a></li></ul>
 <p>© 2026 allofus.one.</p>
 </div></footer>
+<div class="sig"><svg class="heart" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><a href="https://eyetoad.com/" target="_blank" rel="noopener nofollow">Need a website?</a></div>
 <script>(function(){
 var d=document,root=d.documentElement,btn=d.getElementById('theme-btn');
 if(btn){var modes=['auto','light','dark'],names={auto:'Auto',light:'Light',dark:'Dark'};
@@ -344,5 +394,6 @@ f.addEventListener('submit',function(e){e.preventDefault();
  .catch(function(){say('That did not go through. Please call 1-800-481-8638 and we will take it from there.','error');})
  .then(function(){b.disabled=false;});});
 })();</script>
+<script type="module" src="/js/aou-pwa.js"></script>
 </body>
 </html>

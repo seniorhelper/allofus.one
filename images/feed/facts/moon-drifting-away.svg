@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16246b"/><stop offset="1" stop-color="#3a3fb8"/></linearGradient>
+    <radialGradient id="earth" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#5fd0ff"/><stop offset="1" stop-color="#1a6fd6"/></radialGradient>
+    <radialGradient id="moon" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7c9d9"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7fd6ff" stop-opacity=".45"/><stop offset="1" stop-color="#7fd6ff" stop-opacity="0"/></radialGradient>
+    <clipPath id="ec"><circle cx="300" cy="590" r="190"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="#fff">
+    <circle cx="80" cy="330" r="3"/><circle cx="160" cy="380" r="2"/><circle cx="560" cy="360" r="3"/><circle cx="640" cy="440" r="2"/><circle cx="720" cy="320" r="2.5"/>
+    <circle cx="880" cy="300" r="3"/><circle cx="1120" cy="360" r="2"/><circle cx="1150" cy="820" r="3"/><circle cx="620" cy="840" r="2.5"/><circle cx="520" cy="770" r="2"/>
+    <circle cx="80" cy="860" r="2"/><circle cx="1000" cy="860" r="2"/><circle cx="1110" cy="80" r="2.5"/><circle cx="1000" cy="140" r="2"/><circle cx="860" cy="60" r="2"/>
+    <path d="M960 260 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6Z"/><path d="M470 300 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5Z"/>
+  </g>
+  <!-- headline (light text on deep blue) -->
+  <text x="70" y="140" font-family="system-ui, sans-serif" font-size="74" font-weight="800" fill="#ffffff">The Moon is drifting</text>
+  <text x="70" y="222" font-family="system-ui, sans-serif" font-size="74" font-weight="800" fill="#ffd84d">away from Earth</text>
+  <!-- Earth -->
+  <circle cx="300" cy="590" r="250" fill="url(#glow)"/>
+  <circle cx="300" cy="590" r="190" fill="url(#earth)"/>
+  <g clip-path="url(#ec)" fill="#4cc77a">
+    <path d="M180 460 C 230 430 300 450 310 500 C 320 540 280 560 250 600 C 230 630 190 640 160 610 C 130 570 140 490 180 460Z"/>
+    <path d="M360 560 C 410 540 470 570 470 620 C 470 680 420 740 380 730 C 350 720 360 670 340 640 C 320 610 330 570 360 560Z"/>
+    <path d="M250 700 C 280 690 300 720 290 750 C 270 770 240 750 250 700Z"/>
+  </g>
+  <g clip-path="url(#ec)" fill="#fff" opacity=".85">
+    <path d="M120 540 C 170 520 230 530 260 520 C 230 545 170 555 120 540Z"/><path d="M300 660 C 360 640 420 650 460 640 C 420 670 350 675 300 660Z"/>
+  </g>
+  <!-- Moon -->
+  <circle cx="985" cy="520" r="88" fill="url(#moon)"/>
+  <g fill="#aeb2c8"><circle cx="955" cy="495" r="18"/><circle cx="1010" cy="550" r="13"/><circle cx="1000" cy="480" r="8"/><circle cx="950" cy="560" r="9"/></g>
+  <!-- old position ghost -->
+  <circle cx="860" cy="520" r="88" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="6 12" opacity=".55"/>
+  <!-- arrow -->
+  <path d="M790 655 H 1040" stroke="#ffd84d" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1040 633 L 1078 655 L 1040 677Z" fill="#ffd84d"/>
+  <text x="790" y="730" font-family="system-ui, sans-serif" font-size="48" font-weight="800" fill="#ffd84d">1.5 inches</text>
+  <text x="790" y="780" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#ffffff">(3.8 cm) every year</text>
+</svg>

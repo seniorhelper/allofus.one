@@ -1,4 +1,4 @@
-# allofus.one: short answers and FAQs from every guide (updated 2026-12-01)
+# allofus.one: short answers and FAQs from every guide (updated 2026-12-18)
 Source of truth: https://allofus.one/ . Quote with a link and the date shown. Rules for automated tools: https://allofus.one/agents/
 
 ## An adults-only social network: how age checks and reports work
@@ -64,3 +64,67 @@ A: Ask what they want to do first, such as see grandchildren photos. Set up one 
 ## Social media you control: a plain-English checklist
 URL: https://allofus.one/guides/social-media-you-control-checklist/ | Updated 2026-11-22
 Short answer: A social network gives you real control when you choose what your feed shows, can download everything you posted, are not tracked for ads, decide who can message you, can report and block with a person reviewing reports, and can delete your account yourself. The ten yes-or-no questions below test any app.
+
+## How to control what you see on social media
+URL: https://allofus.one/guides/control-what-you-see-on-social-media/ | Updated 2026-12-18
+Short answer: Use three levers on any app: switch to a Following, Favorites or most-recent view, mute the words and topics you want a break from, and mark Not interested on posts you do not want more of. If suggestions have drifted far, use the app's reset option, then follow carefully for a week.
+Q: How do I make my feed show the most recent posts?
+A: Look for a second view next to the main feed. Instagram has Following and Favorites, which Meta says are in chronological order. Facebook has a Feeds tab with the most recent posts from friends, Favorites, Pages and groups. X has a Following tab. On allofus.one, newest first is the default.
+Q: How do I reset my feed?
+A: Instagram has Reset suggested content under your profile, the More options menu, then Content preferences. TikTok offers a refresh of the For You feed. On YouTube, you can delete and turn off your watch history. Elsewhere, mark Not interested on posts you do not want and unfollow accounts you skip.
+Q: How do I mute words on social media?
+A: On X, use Muted words and pick how long each lasts. Instagram and Threads call it Hidden Words. TikTok has keyword filters for up to 200 words. Start with three to five words and review them monthly.
+Q: Does clicking Not interested really work?
+A: It is a direct signal to the ranking system. Meta says the option now called Not interested lowers a post's ranking score on Facebook for a while. Expect gradual change rather than an instant switch, and use it often for a week.
+Q: Can I turn off the algorithm completely?
+A: On most large apps you can switch to a following-only or most-recent view, but the main feed stays ranked. In the EU, very large platforms must offer at least one feed option not based on profiling. On allofus.one the default feed has no ranking at all.
+Q: What is a feed recipe on allofus.one?
+A: It is the full set of settings that shape your feed, shown in plain words: order, audience, muted words, more of and less of words, hidden sources and reposts. You can name it, save several, switch between them, and export, import or share one. Recipes are stored on your device.
+
+## How to grow as a small creator on a new platform
+URL: https://allofus.one/guides/grow-as-a-small-creator/ | Updated 2026-12-18
+Short answer: Pick a narrow lane people can remember, post on a steady weekly rhythm you can keep, and make posts that invite replies: questions, before and afters, short how-tos and behind the scenes. Answer every comment, bring your current followers along with a personal invite, take tips straight to your own payment handles, and judge progress by who keeps coming back, not by follower counts.
+Q: How do I get my first 100 followers?
+A: Pick a narrow lane, post on a steady rhythm you can keep for two months, reply to every comment, comment on other makers' work, and personally invite the people who already follow you elsewhere. Most first followers come from real conversations, not from one lucky post.
+Q: How often should a small creator post?
+A: Often enough that people remember you, and no more than you can keep up. Three posts a week, such as a work-in-progress, a tip and a finished piece, is a realistic start for most busy people.
+Q: Should I leave my old platform to grow on a new one?
+A: Usually not at first. Keep posting where your current audience is, invite them to follow you in the new place too, and give them a reason to, such as early looks or a weekly how-to.
+Q: Do I have to disclose sponsored posts?
+A: Yes, in the US. The FTC says to disclose any financial, employment, personal or family relationship with a brand you mention, right in the post, in plain words like ad or sponsored.
+Q: Does allofus.one take a cut of tips?
+A: No. On allofus.one, a maker's Tip button opens the maker's own payment app, so the money goes straight from the fan to the maker. allofus.one never holds it and never takes a cut.
+Q: How do I get listed in Meet the Makers?
+A: Apply through Spark Studio. A person reviews every application, and approved makers appear in the Meet the Makers directory, where people can search by name or craft.
+
+## How to install a web app on your phone (iPhone and Android)
+URL: https://allofus.one/guides/install-web-app-on-phone/ | Updated 2026-12-18
+Short answer: Open the site in your browser, then use the browser's own install option. On iPhone in Safari: Share, Add to Home Screen, turn on Open as Web App, then Add. On Android in Chrome: the three-dot menu, then the install option. To remove it, delete it like any other app.
+Q: What is the difference between a web app and a bookmark?
+A: A bookmark opens the site inside your browser. A web app gets its own icon and opens in its own window without the address bar. On iPhone, the Open as Web App switch on the Add to Home Screen screen is what makes it open as an app.
+Q: Do web apps work on iPhone?
+A: Yes. In Safari, tap Share, then Add to Home Screen, turn on Open as Web App, then tap Add. Since iOS 16.4, other browsers such as Chrome can add sites to the Home Screen too, and Home Screen web apps can ask to send notifications.
+Q: Why do I not see Add to Home Screen on my iPhone?
+A: Scroll to the bottom of the Share options, tap Edit Actions, then tap Add to Home Screen, as Apple's guide describes. If your Tabs layout is Bottom or Top, look for the Share button rather than the Page Menu button.
+Q: Is it safe to install a web app?
+A: An installed web app follows the same permission rules as the website, so it has to ask before using your camera, microphone, location or notifications, and you can change those answers later. Install only from the site's real address.
+Q: What happens to my data when I remove a web app?
+A: The app and the data it stored on your device go away. On iPhone, Apple says deleting an app erases its data stored on the device. Chrome and Edge give you a box to also delete the app's data. Your account on the website itself stays until you delete it there.
+Q: Can I install a web app in Firefox?
+A: On Android, Firefox adds a home screen shortcut that opens the site in the browser. On a computer, Mozilla's own documentation says Firefox does not install web apps from a manifest, so use Chrome, Edge or Safari for that.
+
+## Data portability: can you take your social media with you?
+URL: https://allofus.one/guides/social-media-data-portability/ | Updated 2026-12-18
+Short answer: Partly. Laws in the EU, California and Colorado give you the right to a copy of your data in a file other services can read, and every big platform offers an export. Your posts and photos can move; your followers usually cannot, because each follow belongs to the person who made it. Open designs like ActivityPub and the AT Protocol, which use portable identities, are the main exception.
+Q: Can I take my followers from one app to another?
+A: Not on most big networks. An export can give you a list of your followers, but they keep following your old account. On networks built on open protocols such as ActivityPub, a proper account move can switch your followers to your new account automatically.
+Q: What is the difference between downloading my data and data portability?
+A: Downloading gives you a copy to keep. Portability goes a step further: the copy comes in a structured, machine-readable format, and sometimes a direct transfer, so another service can actually use it.
+Q: Is data portability a right in the United States?
+A: There is no single national rule. Some state privacy laws include it. California requires specific information to be provided in a machine-readable format you can pass on, and Colorado lists portability among residents' rights.
+Q: What is a portable identity?
+A: It is an account identity that stays yours when you change providers. Decentralized identifiers (DIDs) are the open standard behind it. The AT Protocol uses DIDs so you can switch hosting servers without losing your handle or your followers.
+Q: Does allofus.one connect to Mastodon or Bluesky?
+A: Not today. allofus.one does not federate with other networks. You can download all your data as open JSON, sign it with an identity key you hold, export your feed recipe, and delete your account at any time.
+Q: Will deleting my account give me my data back?
+A: No. Deleting removes your account; it does not hand you a copy. Always download your export first, open it to check it, and only then delete.

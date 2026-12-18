@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8dc"/><stop offset="1" stop-color="#ffe39a"/></linearGradient>
+    <pattern id="hex" width="120" height="208" patternUnits="userSpaceOnUse">
+      <path d="M60 0 L120 34.6 L120 104 L60 138.6 L0 104 L0 34.6Z M60 138.6 L60 208 M0 104 L0 0 M120 104 L120 0" fill="none" stroke="#f2b632" stroke-width="6"/>
+    </pattern>
+    <radialGradient id="comb" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ffd25a"/><stop offset="1" stop-color="#f5b52e"/></radialGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#cfefff" stop-opacity=".7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <!-- comb panel -->
+  <path d="M300 900 C 330 520 560 380 860 380 C 1060 380 1200 430 1200 430 V900Z" fill="url(#comb)"/>
+  <path d="M300 900 C 330 520 560 380 860 380 C 1060 380 1200 430 1200 430 V900Z" fill="url(#hex)" opacity=".55"/>
+  <!-- honey drips -->
+  <!-- sun -->
+  <g transform="translate(1020 150)">
+    <g stroke="#ff9f1c" stroke-width="10" stroke-linecap="round">
+      <path d="M0 -92 V-70 M0 70 V92 M-92 0 H-70 M70 0 H92 M-65 -65 L-50 -50 M50 50 L65 65 M65 -65 L50 -50 M-50 50 L-65 65"/>
+    </g>
+    <circle r="56" fill="#ffc83a"/><circle r="56" fill="none" stroke="#ff9f1c" stroke-width="6"/>
+  </g>
+  <!-- headline -->
+  <text x="80" y="140" font-family="system-ui, sans-serif" font-size="92" font-weight="800" fill="#7a3d00">Bees dance</text>
+  <text x="80" y="238" font-family="system-ui, sans-serif" font-size="92" font-weight="800" fill="#d9480f">directions</text>
+  <text x="84" y="296" font-family="system-ui, sans-serif" font-size="34" font-weight="500" fill="#7a4a12">The waggle points the way to flowers</text>
+
+  <!-- waggle path figure eight; straight run tilted toward the sun -->
+  <g transform="translate(760 640) rotate(28)">
+    <path d="M0 160 C -170 140 -190 -150 0 -160 M0 160 C 170 140 190 -150 0 -160" fill="none" stroke="#7a3d00" stroke-width="7" stroke-dasharray="4 18" stroke-linecap="round"/>
+    <path d="M0 150 l14 -15 l-28 -15 l28 -15 l-28 -15 l28 -15 l-28 -15 l28 -15 l-28 -15 l28 -15 l-28 -15 l28 -15 l-28 -15 l28 -15 l-28 -15 l28 -15 l-14 -15" fill="none" stroke="#d9480f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M0 -190 l-22 30 h44Z" fill="#d9480f"/>
+  </g>
+  <!-- flower in the distance along the run's direction -->
+  <g transform="translate(965 265)">
+    <g fill="#ff6fa3"><circle cx="0" cy="-26" r="22"/><circle cx="25" cy="-8" r="22"/><circle cx="16" cy="22" r="22"/><circle cx="-16" cy="22" r="22"/><circle cx="-25" cy="-8" r="22"/></g>
+    <circle r="16" fill="#ffd23f"/>
+  </g>
+
+  <!-- bee -->
+  <g transform="translate(838 498) rotate(28) scale(.8)">
+    <g stroke="#7a3d00" stroke-width="7" stroke-linecap="round" opacity=".6"><path d="M-110 -10 l-26 -10 M-114 30 l-28 0 M-110 70 l-26 10 M110 -10 l26 -10 M114 30 l28 0 M110 70 l26 10"/></g>
+    <ellipse cx="-36" cy="-58" rx="40" ry="78" transform="rotate(-28 -36 -58)" fill="url(#wing)" stroke="#9fd8f0" stroke-width="4"/>
+    <ellipse cx="36" cy="-58" rx="40" ry="78" transform="rotate(28 36 -58)" fill="url(#wing)" stroke="#9fd8f0" stroke-width="4"/>
+    <ellipse cx="0" cy="30" rx="58" ry="84" fill="#ffc21a"/>
+    <path d="M-56 10 Q0 30 56 10 L57 36 Q0 56 -57 36Z" fill="#3b2a1a"/>
+    <path d="M-48 64 Q0 84 48 64 L40 88 Q0 104 -40 88Z" fill="#3b2a1a"/>
+    <path d="M-6 112 L0 132 L6 112Z" fill="#3b2a1a"/>
+    <circle cx="0" cy="-60" r="38" fill="#3b2a1a"/>
+    <circle cx="-15" cy="-72" r="9" fill="#fff"/><circle cx="15" cy="-72" r="9" fill="#fff"/>
+    <circle cx="-14" cy="-73" r="5" fill="#1a120a"/><circle cx="16" cy="-73" r="5" fill="#1a120a"/>
+    <path d="M-14 -94 C -26 -130 -44 -140 -56 -136" fill="none" stroke="#3b2a1a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M14 -94 C 26 -130 44 -140 56 -136" fill="none" stroke="#3b2a1a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-58" cy="-136" r="8" fill="#3b2a1a"/><circle cx="58" cy="-136" r="8" fill="#3b2a1a"/>
+    <path d="M-30 -10 C -16 -20 16 -20 30 -10" fill="none" stroke="#fff3c0" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3fff4"/><stop offset="1" stop-color="#e6ecff"/></linearGradient>
+    <g id="bone"><rect x="-40" y="-9" width="80" height="18" rx="9" fill="#fffdf6" stroke="#c9b98f" stroke-width="3"/>
+      <circle cx="-42" cy="-11" r="13" fill="#fffdf6" stroke="#c9b98f" stroke-width="3"/><circle cx="-42" cy="11" r="13" fill="#fffdf6" stroke="#c9b98f" stroke-width="3"/>
+      <circle cx="42" cy="-11" r="13" fill="#fffdf6" stroke="#c9b98f" stroke-width="3"/><circle cx="42" cy="11" r="13" fill="#fffdf6" stroke="#c9b98f" stroke-width="3"/>
+      <rect x="-40" y="-7" width="80" height="14" fill="#fffdf6"/></g>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="70" y="120" font-family="system-ui, sans-serif" font-size="62" font-weight="800" fill="#24406e">Babies have more bones</text>
+  <text x="70" y="196" font-family="system-ui, sans-serif" font-size="62" font-weight="800" fill="#e0457a">than grown-ups</text>
+  <!-- left panel: many small bones -->
+  <rect x="70" y="270" width="470" height="470" rx="28" fill="#ffffff" stroke="#bfe9d6" stroke-width="5"/>
+  <g transform="translate(70 270)">
+    <use href="#bone" transform="translate(110 90) scale(.55) rotate(20)"/><use href="#bone" transform="translate(220 80) scale(.5) rotate(-30)"/><use href="#bone" transform="translate(330 95) scale(.55) rotate(60)"/>
+    <use href="#bone" transform="translate(400 170) scale(.5) rotate(-10)"/><use href="#bone" transform="translate(90 190) scale(.5) rotate(-50)"/><use href="#bone" transform="translate(190 170) scale(.55) rotate(10)"/>
+    <use href="#bone" transform="translate(300 190) scale(.5) rotate(-70)"/><use href="#bone" transform="translate(130 280) scale(.55) rotate(35)"/><use href="#bone" transform="translate(240 260) scale(.5) rotate(-15)"/>
+    <use href="#bone" transform="translate(360 270) scale(.55) rotate(25)"/><use href="#bone" transform="translate(410 80) scale(.42) rotate(80)"/><use href="#bone" transform="translate(60 120) scale(.42) rotate(85)"/>
+    <use href="#bone" transform="translate(170 340) scale(.45) rotate(-40)"/><use href="#bone" transform="translate(300 330) scale(.45) rotate(70)"/><use href="#bone" transform="translate(400 340) scale(.42) rotate(-20)"/>
+    <use href="#bone" transform="translate(75 320) scale(.42) rotate(15)"/>
+    <text x="235" y="425" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#1f8a63">275 to 300</text>
+  </g>
+  <text x="305" y="800" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#24406e">at birth</text>
+  <!-- arrow -->
+  <path d="M570 505 H 630" stroke="#e0457a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M626 480 L 664 505 L 626 530Z" fill="#e0457a"/>
+  <!-- right panel: fewer, bigger bones -->
+  <rect x="690" y="270" width="440" height="470" rx="28" fill="#ffffff" stroke="#cdd6ff" stroke-width="5"/>
+  <g transform="translate(690 270)">
+    <use href="#bone" transform="translate(130 110) scale(1.15) rotate(-25)"/>
+    <use href="#bone" transform="translate(310 130) scale(1.2) rotate(30)"/>
+    <use href="#bone" transform="translate(150 260) scale(1.1) rotate(20)"/>
+    <use href="#bone" transform="translate(310 280) scale(1.15) rotate(-35)"/>
+    <text x="220" y="425" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#4a5ed6">206</text>
+  </g>
+  <text x="910" y="800" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#24406e">for most adults</text>
+  <text x="600" y="862" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="500" fill="#4b5d7a">Small bones join together as we grow</text>
+</svg>

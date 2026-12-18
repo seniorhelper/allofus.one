@@ -1,1 +1,35 @@
-{"name":"allofus.one","short_name":"allofus","description":"A free social network for adults 18+: a newest-first feed with no hidden algorithm, your own page, Constellations, Rooms and a 3D world with VR.","start_url":"/","scope":"/","display":"standalone","background_color":"#fbf8f2","theme_color":"#1b1f3b","icons":[{"src":"/images/favicon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"}],"id":"/","lang":"en-US"}
+{
+  "name": "allofus.one",
+  "short_name": "allofus",
+  "description": "A free social network for adults 18+: a newest-first feed with no hidden algorithm, your own page, Constellations, Rooms and a 3D world with VR.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#fbf8f2",
+  "theme_color": "#1b1f3b",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["social"],
+  "launch_handler": { "client_mode": "navigate-existing" },
+  "icons": [
+    { "src": "/images/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/images/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/images/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/images/screens/feed-phone-1.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Your feed, newest first, with no ranking at all" },
+    { "src": "/images/screens/feed-phone-2.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Photos, polls and brain teasers, in the order they were shared" },
+    { "src": "/images/screens/feed-desktop-1.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "The allofus.one feed on a computer, with news, tools and Rooms" },
+    { "src": "/images/screens/feed-desktop-2.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Read, react, comment and share from one wide view" }
+  ],
+  "shortcuts": [
+    { "name": "Feed", "short_name": "Feed", "description": "Open your feed", "url": "/", "icons": [{ "src": "/images/icons/shortcut-feed-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Messages", "short_name": "Messages", "description": "Open your private messages", "url": "/?v=dm", "icons": [{ "src": "/images/icons/shortcut-messages-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Meet the Makers", "short_name": "Makers", "description": "Browse and search makers", "url": "/makers/", "icons": [{ "src": "/images/icons/shortcut-makers-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Lantern Guides", "short_name": "Guides", "description": "Read the Lantern Guides", "url": "/guides/", "icons": [{ "src": "/images/icons/shortcut-guides-96.png", "sizes": "96x96", "type": "image/png" }] }
+  ],
+  "prefer_related_applications": false
+}

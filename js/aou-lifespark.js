@@ -180,9 +180,9 @@ async function saveDay(sb, me, day, row) {
 export const SPARK_CSS = `.mu-wrap{max-width:900px;margin:14px auto;padding:0 12px;display:grid;gap:14px;font-family:Poppins,Arial,sans-serif}
 .mu-hero{background:linear-gradient(135deg,#0b1a3a,#312e81 60%,#7c3aed);color:#fff;border-radius:20px;padding:20px 22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .mu-hero h2{margin:0;font:800 22px/1.2 Poppins,Arial}.mu-hero p{margin:4px 0 0;color:#dbeafe;font:500 13.5px/1.45 Poppins,Arial}
-.mu-tabs{display:flex;gap:6px;flex-wrap:wrap}.mu-tabs button{border:1.5px solid #e2e8f0;background:#fff;border-radius:999px;min-height:38px;padding:0 14px;font:700 13px Poppins,Arial;color:#0f172a;cursor:pointer}.mu-tabs button.on{background:#0b1a3a;color:#fff;border-color:#0b1a3a}
+.mu-tabs{display:flex;gap:6px;flex-wrap:wrap}.mu-tabs button{border:1.5px solid #e2e8f0;background:#fff;border-radius:10px;min-height:38px;padding:0 14px;font:700 13px Poppins,Arial;color:#0f172a;cursor:pointer}.mu-tabs button.on{background:#0b1a3a;color:#fff;border-color:#0b1a3a}
 .mu-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px 18px}.mu-card h3{margin:0 0 6px;font:800 16px Poppins,Arial;color:#0b1a3a;display:flex;align-items:center;gap:8px}.mu-card p{margin:0 0 8px;color:#475569;font:500 13.5px/1.5 Poppins,Arial}
-.mu-cat{font:800 10.5px/1 Poppins,Arial;letter-spacing:.09em;text-transform:uppercase;color:#fff;border-radius:999px;padding:5px 9px;background:var(--c,#0369a1)}
+.mu-cat{font:800 10.5px/1 Poppins,Arial;letter-spacing:.09em;text-transform:uppercase;color:#fff;border-radius:6px;padding:5px 9px;background:var(--c,#0369a1)}
 .mu-spark{font:700 19px/1.4 Poppins,Arial;color:#0b1a3a;margin:8px 0 12px}
 .mu-row{display:flex;gap:8px;flex-wrap:wrap}.mu-row .fl-btn{min-height:40px}
 .mu-wins{display:grid;gap:8px;margin-top:6px}.mu-win{display:flex;gap:10px;align-items:center;border:1.5px solid #e2e8f0;border-radius:12px;padding:6px 8px 6px 12px}.mu-win input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:#16a34a}.mu-win input[type=text]{flex:1;border:0;outline:0;font:600 14px Poppins,Arial;color:#0f172a;min-width:0;background:transparent}.mu-win.done input[type=text]{text-decoration:line-through;color:#64748b}

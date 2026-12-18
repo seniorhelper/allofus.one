@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1e0"/><stop offset="1" stop-color="#f6dcff"/></linearGradient>
+    <radialGradient id="venus" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#fff2c2"/><stop offset=".6" stop-color="#f7c676"/><stop offset="1" stop-color="#d98d3c"/></radialGradient>
+    <clipPath id="vc"><circle cx="320" cy="560" r="220"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="#e0b8f5"><circle cx="1100" cy="80" r="5"/><circle cx="700" cy="330" r="4"/><circle cx="120" cy="300" r="4"/><circle cx="600" cy="860" r="5"/><circle cx="1150" cy="860" r="4"/></g>
+  <text x="70" y="130" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#5a2d7a">On Venus, one day lasts</text>
+  <text x="66" y="230" font-family="system-ui, sans-serif" font-size="98" font-weight="800" fill="#d4631c">longer than a year</text>
+  <!-- Venus -->
+  <circle cx="320" cy="560" r="250" fill="#ffd9a0" opacity=".35"/>
+  <circle cx="320" cy="560" r="220" fill="url(#venus)"/>
+  <g clip-path="url(#vc)" fill="none" stroke="#e8a85a" stroke-width="18" stroke-linecap="round" opacity=".6">
+    <path d="M80 480 C 180 450 260 500 380 470 S 540 440 580 460"/>
+    <path d="M80 560 C 200 590 300 540 420 570 S 540 600 580 580"/>
+    <path d="M90 650 C 200 620 320 670 440 650"/>
+  </g>
+  <g clip-path="url(#vc)" fill="none" stroke="#fff6dd" stroke-width="10" stroke-linecap="round" opacity=".7">
+    <path d="M140 520 C 220 505 280 530 340 515"/><path d="M250 610 C 320 600 380 620 460 605"/>
+  </g>
+  <!-- slow spin arrow -->
+  <path d="M120 360 C 200 300 300 290 380 310" fill="none" stroke="#5a2d7a" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <path d="M372 292 L 410 318 L 368 332Z" fill="#5a2d7a"/>
+  <!-- card: day -->
+  <g transform="translate(640 330)">
+    <rect width="480" height="200" rx="18" fill="#ffffff" stroke="#f0c9a0" stroke-width="4"/>
+    <g transform="translate(80 100)">
+      <circle r="34" fill="#ffb627"/>
+      <g stroke="#ffb627" stroke-width="7" stroke-linecap="round"><path d="M0 -58 V-46 M0 46 V58 M-58 0 H-46 M46 0 H58 M-41 -41 l8 8 M33 33 l8 8 M41 -41 l-8 8 M-33 33 l-8 8"/></g>
+    </g>
+    <text x="170" y="78" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#5a2d7a">1 spin (a day)</text>
+    <text x="170" y="150" font-family="system-ui, sans-serif" font-size="56" font-weight="800" fill="#d4631c">243 days</text>
+  </g>
+  <!-- card: year -->
+  <g transform="translate(640 570)">
+    <rect width="480" height="200" rx="18" fill="#ffffff" stroke="#e2c4f5" stroke-width="4"/>
+    <g transform="translate(80 100)">
+      <ellipse rx="58" ry="30" fill="none" stroke="#a46bd6" stroke-width="6"/>
+      <circle r="14" fill="#ffb627"/>
+      <circle cx="50" cy="-15" r="10" fill="#e8a85a"/>
+    </g>
+    <text x="170" y="78" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#5a2d7a">1 orbit (a year)</text>
+    <text x="170" y="150" font-family="system-ui, sans-serif" font-size="56" font-weight="800" fill="#7b3fb8">225 days</text>
+  </g>
+  <text x="640" y="830" font-family="system-ui, sans-serif" font-size="28" font-weight="500" fill="#5a2d7a">counted in Earth days</text>
+</svg>

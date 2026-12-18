@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9fbf4"/><stop offset="1" stop-color="#ffe7d9"/>
+    </linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2fbf8a"/><stop offset="1" stop-color="#138a6a"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a8a"/><stop offset="1" stop-color="#ff9a3c"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#7fd9c0" stop-opacity=".9"/><stop offset="1" stop-color="#bff3e4" stop-opacity=".25"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="930" cy="330" r="300" fill="url(#sun)"/>
+  <!-- soft hills -->
+  <path d="M0 790 C 220 720 420 760 620 740 S 1000 700 1200 760 V900 H0Z" fill="#c9f0dc"/>
+  <path d="M0 840 C 260 800 520 830 760 815 S 1080 800 1200 830 V900 H0Z" fill="#a9e6c6"/>
+
+  <!-- headline -->
+  <text x="80" y="128" font-family="system-ui, sans-serif" font-size="46" font-weight="600" fill="#1f4d43">Hummingbirds can fly</text>
+  <text x="76" y="232" font-family="system-ui, sans-serif" font-size="112" font-weight="800" fill="#e0336a" letter-spacing="2">BACKWARD</text>
+  <text x="82" y="290" font-family="system-ui, sans-serif" font-size="36" font-weight="500" fill="#2d6a5c">and sideways, and straight up</text>
+
+  <!-- flower vine -->
+  <path d="M1200 360 C 1100 420 1080 520 1110 640 S 1090 800 1040 900" fill="none" stroke="#3aa76d" stroke-width="14" stroke-linecap="round"/>
+  <path d="M1098 470 C 1040 440 1010 470 1000 500 C 1040 510 1080 500 1098 470Z" fill="#45b97a"/>
+  <path d="M1110 700 C 1170 660 1190 690 1196 720 C 1160 735 1125 725 1110 700Z" fill="#45b97a"/>
+  <path d="M1108 600 C 1060 610 1040 650 1045 680 C 1080 670 1105 640 1108 600Z" fill="#3aa76d"/>
+  <!-- trumpet flower 1 (pointing left at bird) -->
+  <g transform="translate(1100 540)">
+    <path d="M0 0 C -60 -18 -120 -26 -190 -40 L -200 -10 C -130 -2 -60 10 0 22Z" fill="url(#petal)"/>
+    <path d="M-190 -40 C -230 -90 -270 -60 -250 -30 C -290 -40 -300 10 -255 14 C -280 50 -240 80 -200 -10Z" fill="#ff4d7d"/>
+    <ellipse cx="-206" cy="-24" rx="14" ry="26" fill="#ffd36b"/>
+    <path d="M0 0 C 20 6 30 16 26 26 C 10 26 0 22 0 22Z" fill="#3aa76d"/>
+  </g>
+  <!-- trumpet flower 2 -->
+  <g transform="translate(1130 735) rotate(-12)">
+    <path d="M0 0 C -50 -14 -100 -20 -150 -30 L -158 -6 C -100 0 -50 10 0 18Z" fill="url(#petal)"/>
+    <path d="M-150 -30 C -185 -70 -215 -48 -198 -24 C -230 -30 -238 8 -202 12 C -222 42 -190 64 -158 -6Z" fill="#ff6a8f"/>
+    <ellipse cx="-162" cy="-18" rx="10" ry="20" fill="#ffd36b"/>
+  </g>
+  <!-- bud -->
+  <ellipse cx="1150" cy="420" rx="38" ry="14" transform="rotate(-25 1150 420)" fill="#ff8aa8"/>
+
+  <!-- backward motion arrow -->
+  <g fill="none" stroke="#e0336a" stroke-width="10" stroke-linecap="round">
+    <path d="M330 640 C 260 660 210 640 170 600" stroke-dasharray="2 22"/>
+  </g>
+  <path d="M150 580 L 205 590 L 172 630 Z" fill="#e0336a"/>
+
+  <!-- hummingbird -->
+  <g transform="translate(560 575) rotate(-8)">
+    <!-- far wing -->
+    <path d="M-10 -30 C 10 -150 80 -230 150 -250 C 120 -180 70 -90 20 -20Z" fill="url(#wing)"/>
+    <!-- tail -->
+    <path d="M-118 36 L -230 110 L -196 62 L -248 70 L -128 18Z" fill="#127a5e"/>
+    <path d="M-118 36 L -226 96 L -132 26Z" fill="#1d9b73"/>
+    <!-- body -->
+    <ellipse cx="-20" cy="12" rx="112" ry="52" transform="rotate(-18 -20 12)" fill="url(#back)"/>
+    <!-- belly -->
+    <path d="M-110 50 C -60 70 10 62 50 20 C 40 50 0 80 -60 82 C -90 80 -108 66 -110 50Z" fill="#f3fbf7"/>
+    <!-- head -->
+    <circle cx="70" cy="-48" r="46" fill="#22a87a"/>
+    <path d="M110 -46 C 108 -6 70 22 24 14 C 10 0 14 -20 28 -30 C 58 -24 88 -30 110 -46Z" fill="#e3245c"/>
+    <path d="M40 -6 C 60 2 82 -4 96 -20" fill="none" stroke="#ff86a8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <!-- beak -->
+    <path d="M108 -62 L 252 -86 L 112 -46Z" fill="#2b2b33"/>
+    <!-- eye -->
+    <circle cx="86" cy="-58" r="10" fill="#1b1b22"/>
+    <circle cx="89" cy="-61" r="3.5" fill="#fff"/>
+    <path d="M70 -74 C 78 -80 92 -80 100 -72" fill="none" stroke="#ffffff" stroke-width="3" opacity=".6"/>
+    <!-- near wing -->
+    <path d="M-20 -18 C -40 -150 -120 -250 -210 -270 C -170 -190 -110 -90 -50 -6Z" fill="url(#wing)" stroke="#5cc9aa" stroke-width="3"/>
+    <path d="M-40 -40 C -70 -130 -120 -190 -170 -220" fill="none" stroke="#5cc9aa" stroke-width="3" opacity=".7"/>
+    <!-- wing blur arcs -->
+    <g fill="none" stroke="#7fd9c0" stroke-width="5" stroke-linecap="round" opacity=".7">
+      <path d="M-250 -250 C -270 -210 -270 -170 -250 -130"/>
+      <path d="M180 -260 C 200 -220 200 -180 185 -140"/>
+    </g>
+  </g>
+</svg>

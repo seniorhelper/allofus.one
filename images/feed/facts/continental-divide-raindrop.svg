@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dff4ff"/><stop offset="1" stop-color="#f4fff2"/></linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5bbf8a"/><stop offset="1" stop-color="#2f8f66"/></linearGradient>
+    <linearGradient id="right" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa57a"/><stop offset="1" stop-color="#257556"/></linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fe0ff"/><stop offset="1" stop-color="#1f8fe0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <!-- cloud -->
+  <g fill="#ffffff"><ellipse cx="600" cy="300" rx="120" ry="44"/><ellipse cx="560" cy="270" rx="64" ry="50"/><ellipse cx="640" cy="262" rx="70" ry="58"/></g>
+  <!-- mountain -->
+  <path d="M0 900 L0 760 C 160 720 300 640 420 560 C 500 505 560 450 600 410 L600 900Z" fill="url(#left)"/>
+  <path d="M1200 900 L1200 760 C 1040 720 900 640 780 560 C 700 505 640 450 600 410 L600 900Z" fill="url(#right)"/>
+  <path d="M600 410 L640 452 L612 446 L600 470 L586 446 L560 452Z" fill="#ffffff"/>
+  <g fill="#1f6d4c" opacity=".55">
+    <path d="M150 760 l20 -50 l20 50Z M200 770 l18 -44 l18 44Z M980 760 l20 -50 l20 50Z M1040 772 l18 -44 l18 44Z"/>
+  </g>
+  <!-- raindrop at the crest -->
+  <path d="M600 330 C 600 330 566 376 566 398 C 566 418 582 432 600 432 C 618 432 634 418 634 398 C 634 376 600 330 600 330Z" fill="url(#drop)" stroke="#ffffff" stroke-width="4"/>
+  <!-- streams splitting -->
+  <g fill="none" stroke="#2aa7f0" stroke-width="12" stroke-linecap="round">
+    <path d="M585 460 C 520 520 470 560 380 620 C 300 670 230 690 150 700"/>
+    <path d="M615 460 C 680 520 730 560 820 620 C 900 670 970 690 1050 700"/>
+  </g>
+  <path d="M150 680 L 104 702 L 152 722Z" fill="#2aa7f0"/>
+  <path d="M1050 680 L 1096 702 L 1048 722Z" fill="#2aa7f0"/>
+  <!-- ocean labels -->
+  <g font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="60" y="770" width="300" height="84" rx="12" fill="#ffffff"/>
+    <text x="210" y="826" font-size="42" fill="#1c6fbf">To the Pacific</text>
+    <rect x="840" y="770" width="310" height="84" rx="12" fill="#ffffff"/>
+    <text x="995" y="826" font-size="42" fill="#1c6fbf">To the Atlantic</text>
+  </g>
+  <!-- headline -->
+  <text x="600" y="110" text-anchor="middle" font-family="system-ui, sans-serif" font-size="80" font-weight="800" fill="#16516e">One raindrop, two oceans</text>
+  <text x="600" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="500" fill="#2a6a5a">Colorado's Continental Divide decides where it goes</text>
+</svg>

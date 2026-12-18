@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7ec"/><stop offset="1" stop-color="#ecfbf3"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1110" cy="80" r="150" fill="#ffd166" opacity=".35"/>
+  <circle cx="60" cy="600" r="120" fill="#c4b5fd" opacity=".35"/>
+  <text x="72" y="96" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="26" font-weight="700" fill="#0f766e" letter-spacing="3">ALLOFUS.ONE · LANTERN GUIDES</text>
+  <text font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" fill="#14183a" font-size="66">
+    <tspan x="72" y="190">How to grow as a</tspan>
+    <tspan x="72" y="268">small creator on a</tspan>
+    <tspan x="72" y="346">new platform</tspan>
+  </text>
+  <text font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="28" fill="#4d5272"><tspan x="72" y="440">A narrow lane, a steady rhythm,</tspan><tspan x="72" y="480">and your first 100 people.</tspan></text>
+  <!-- steps -->
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="720" y="470" width="120" height="90" rx="12" fill="#7dd3fc" stroke="#14183a" stroke-width="5"/>
+    <text x="780" y="528" font-size="38" fill="#14183a">1</text>
+    <rect x="850" y="390" width="120" height="170" rx="12" fill="#6ee7b7" stroke="#14183a" stroke-width="5"/>
+    <text x="910" y="488" font-size="38" fill="#14183a">10</text>
+    <rect x="980" y="300" width="140" height="260" rx="12" fill="#c6f432" stroke="#14183a" stroke-width="5"/>
+    <text x="1050" y="445" font-size="38" fill="#14183a">100</text>
+  </g>
+  <path d="M700 562 h440" stroke="#14183a" stroke-width="6" stroke-linecap="round"/>
+  <!-- sprout on top step -->
+  <path d="M1050 300 C 1050 260, 1046 230, 1050 196" fill="none" stroke="#0f766e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M1050 262 C 1020 250, 1004 226, 1006 206 C 1030 208, 1048 228, 1050 262z" fill="#6ee7b7" stroke="#14183a" stroke-width="4"/>
+  <path d="M1050 240 C 1080 230, 1096 206, 1094 186 C 1070 188, 1052 208, 1050 240z" fill="#6ee7b7" stroke="#14183a" stroke-width="4"/>
+  <g transform="translate(1050 176)">
+    <circle r="14" fill="#ffd166" stroke="#14183a" stroke-width="4"/>
+    <g fill="#ff8fab" stroke="#14183a" stroke-width="3"><ellipse cx="0" cy="-26" rx="10" ry="13"/><ellipse cx="0" cy="26" rx="10" ry="13"/><ellipse cx="-26" cy="0" rx="13" ry="10"/><ellipse cx="26" cy="0" rx="13" ry="10"/></g>
+    <circle r="14" fill="#ffd166" stroke="#14183a" stroke-width="4"/>
+  </g>
+  <!-- speech bubbles -->
+  <g stroke="#14183a" stroke-width="4">
+    <path d="M736 330 h90 a14 14 0 0 1 14 14 v40 a14 14 0 0 1 -14 14 h-56 l-20 18 v-18 h-14 a14 14 0 0 1 -14 -14 v-40 a14 14 0 0 1 14 -14z" fill="#ffffff"/>
+    <path d="M884 236 h70 a14 14 0 0 1 14 14 v34 a14 14 0 0 1 -14 14 h-18 v16 l-18 -16 h-34 a14 14 0 0 1 -14 -14 v-34 a14 14 0 0 1 14 -14z" fill="#ffffff"/>
+  </g>
+  <path d="M776 374 c-10 -12 6 -22 14 -10 c8 -12 24 -2 14 10 l-14 14z" fill="#e11d48"/>
+  <text x="919" y="280" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="34" font-weight="800" fill="#2056d6" text-anchor="middle">?</text>
+</svg>

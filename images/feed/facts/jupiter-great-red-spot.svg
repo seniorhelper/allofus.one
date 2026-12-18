@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1f6e"/><stop offset="1" stop-color="#5b2f9e"/></linearGradient>
+    <clipPath id="jc"><circle cx="760" cy="1080" r="760"/></clipPath>
+    <radialGradient id="spot" cx=".45" cy=".45" r=".6"><stop offset="0" stop-color="#ffb08a"/><stop offset=".55" stop-color="#e8684a"/><stop offset="1" stop-color="#c8452f"/></radialGradient>
+    <radialGradient id="earth" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6fd6ff"/><stop offset="1" stop-color="#1f74d8"/></radialGradient>
+    <radialGradient id="shade" cx=".35" cy=".1" r="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#2a1f6e" stop-opacity=".45"/></radialGradient>
+    <clipPath id="ec"><circle cx="0" cy="0" r="132"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="#fff"><circle cx="90" cy="420" r="3"/><circle cx="210" cy="520" r="2"/><circle cx="1110" cy="70" r="3"/><circle cx="980" cy="150" r="2"/><circle cx="1150" cy="230" r="2"/><circle cx="60" cy="720" r="2.5"/><circle cx="820" cy="40" r="2"/>
+    <path d="M1040 300 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6Z"/><path d="M150 330 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5Z"/></g>
+  <!-- Jupiter limb -->
+  <g clip-path="url(#jc)">
+    <rect x="0" y="300" width="1200" height="600" fill="#f4dcb4"/>
+    <rect x="0" y="320" width="1200" height="50" fill="#e9c08e"/>
+    <rect x="0" y="400" width="1200" height="38" fill="#fbe9cc"/>
+    <path d="M0 470 C 200 455 400 490 600 470 S 1000 455 1200 475 V540 C 1000 525 800 555 600 540 S 200 525 0 545Z" fill="#d49a66"/>
+    <rect x="0" y="560" width="1200" height="40" fill="#fbe9cc"/>
+    <path d="M0 620 C 300 600 500 640 800 620 S 1100 610 1200 625 V700 C 1000 690 800 710 600 700 S 200 690 0 705Z" fill="#e2b07c"/>
+    <rect x="0" y="720" width="1200" height="40" fill="#f7e2bf"/>
+    <path d="M0 780 C 300 770 600 800 1200 780 V900 H0Z" fill="#d6a06c"/>
+    <!-- Great Red Spot -->
+    <ellipse cx="440" cy="620" rx="196" ry="118" fill="#f0b98f"/>
+    <ellipse cx="440" cy="620" rx="176" ry="104" fill="url(#spot)"/>
+    <rect width="1200" height="900" fill="url(#shade)"/>
+  </g>
+  <!-- Earth inside the spot, to scale (spot ~1.3 Earths wide) -->
+  <g transform="translate(905 600)">
+    <circle r="137" fill="#ffffff" opacity=".5"/>
+    <circle r="132" fill="url(#earth)"/>
+    <g clip-path="url(#ec)" fill="#53c97f" transform="scale(2.1)"><path d="M-40 -40 C -20 -52 10 -44 8 -22 C 6 -6 -14 0 -22 16 C -34 22 -50 6 -48 -14 C -48 -26 -46 -34 -40 -40Z"/><path d="M14 4 C 32 -4 52 10 48 30 C 44 48 26 56 18 44 C 12 34 4 14 14 4Z"/></g>
+  </g>
+  <!-- width brackets -->
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+    <path d="M264 760 H616 M264 745 V775 M616 745 V775"/>
+    <path d="M773 760 H1037 M773 745 V775 M1037 745 V775"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="700" font-size="32" text-anchor="middle">
+    <rect x="300" y="790" width="280" height="56" rx="10" fill="#ffffff"/>
+    <text x="440" y="829" fill="#b3341f">Great Red Spot</text>
+    <rect x="835" y="790" width="140" height="56" rx="10" fill="#ffffff"/>
+    <text x="905" y="829" fill="#1f5fb8">Earth</text>
+  </g>
+  <!-- headline -->
+  <text x="70" y="130" font-family="system-ui, sans-serif" font-size="66" font-weight="800" fill="#ffffff">One storm on Jupiter</text>
+  <text x="70" y="214" font-family="system-ui, sans-serif" font-size="66" font-weight="800" fill="#ffc15e">is wider than Earth</text>
+  <text x="74" y="270" font-family="system-ui, sans-serif" font-size="34" font-weight="500" fill="#e8e0ff">The Great Red Spot is about 1.3 times as wide</text>
+</svg>

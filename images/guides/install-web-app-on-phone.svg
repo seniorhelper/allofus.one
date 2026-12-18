@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8e7"/><stop offset="1" stop-color="#e6f6ff"/></linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="140" fill="#fde68a" opacity=".55"/>
+  <circle cx="760" cy="600" r="120" fill="#bbf7d0" opacity=".6"/>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif">
+    <rect x="70" y="70" width="12" height="44" rx="3" fill="#f43f5e"/>
+    <text x="96" y="102" font-size="26" font-weight="700" fill="#2056d6" letter-spacing="1">allofus.one · Lantern Guides</text>
+    <text x="70" y="205" font-size="66" font-weight="800" fill="#14183a">How to install</text>
+    <text x="70" y="283" font-size="66" font-weight="800" fill="#14183a">a web app on</text>
+    <text x="70" y="361" font-size="66" font-weight="800" fill="#14183a">your phone</text>
+    <text x="70" y="430" font-size="34" font-weight="600" fill="#4d5272">iPhone, iPad and Android, step by step</text>
+    <g transform="translate(70,480)">
+      <rect width="150" height="56" rx="8" fill="#14183a"/><text x="75" y="37" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">Share</text>
+      <path d="M168 28h28m-10-10 10 10-10 10" stroke="#14183a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="214" width="230" height="56" rx="8" fill="#fff" stroke="#14183a" stroke-width="3"/><text x="329" y="37" font-size="24" font-weight="700" fill="#14183a" text-anchor="middle">Add to Home</text>
+    </g>
+  </g>
+  <!-- phone -->
+  <g transform="translate(820,70)">
+    <rect x="-8" y="8" width="300" height="500" rx="46" fill="#14183a" opacity=".12"/>
+    <rect width="300" height="500" rx="46" fill="#14183a"/>
+    <rect x="14" y="14" width="272" height="472" rx="34" fill="url(#scr)"/>
+    <rect x="110" y="28" width="80" height="20" rx="10" fill="#14183a"/>
+    <g>
+      <rect x="40" y="80" width="60" height="60" rx="16" fill="#fff"/><rect x="120" y="80" width="60" height="60" rx="16" fill="#fde68a"/><rect x="200" y="80" width="60" height="60" rx="16" fill="#fff"/>
+      <rect x="40" y="170" width="60" height="60" rx="16" fill="#bbf7d0"/><rect x="120" y="170" width="60" height="60" rx="16" fill="#fff"/><rect x="200" y="170" width="60" height="60" rx="16" fill="#fecdd3"/>
+      <rect x="40" y="260" width="60" height="60" rx="16" fill="#fff"/>
+      <rect x="120" y="260" width="60" height="60" rx="16" fill="#fff" stroke="#f43f5e" stroke-width="4" stroke-dasharray="8 6"/>
+      <path d="M150 276v28M136 290h28" stroke="#f43f5e" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <rect x="40" y="400" width="220" height="56" rx="18" fill="#ffffff" opacity=".55"/>
+  </g>
+  <!-- new app icon flying in -->
+  <path d="M1108 404 C 1100 372, 1060 352, 1012 358" stroke="#14183a" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="2 11"/>
+  <path d="M1024 346 l-14 12 16 8" stroke="#14183a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(1122,478) rotate(8)">
+    <rect x="-48" y="-48" width="96" height="96" rx="24" fill="#ffffff" stroke="#14183a" stroke-width="4"/>
+    <circle cx="0" cy="0" r="11" fill="#84cc16"/>
+    <ellipse cx="0" cy="0" rx="33" ry="13" fill="none" stroke="#0ea5e9" stroke-width="4"/>
+    <ellipse cx="0" cy="0" rx="13" ry="33" fill="none" stroke="#10b981" stroke-width="4"/>
+  </g>
+</svg>

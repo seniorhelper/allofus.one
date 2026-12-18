@@ -63,7 +63,7 @@ export default function (desk) {
     if (tt.total > 0) {
       let x = 504; const last = tt.shares.reduce((a, s, i) => (s > 0 ? i : a), -1);
       tt.shares.forEach((s, i) => { if (s <= 0) return; const w = i === last ? 960 - x : Math.max(2, Math.round(456 * s)); g.fillStyle = LINE_COL[i]; g.fillRect(x, 540, Math.min(w, 960 - x), 26); x += w; });
-      desk.label(g, 'Colours match the lines above.', 504, 592, 20, '#aab3c2', 'left', 500, 456);
+      desk.label(g, 'Colors match the lines above.', 504, 592, 20, '#aab3c2', 'left', 500, 456);
     } else desk.label(g, 'Add amounts to see how the money splits.', 504, 592, 20, '#aab3c2', 'left', 500, 456);
   }
   function drawPack(p, g, t, pk) {

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8e4ff"/><stop offset="1" stop-color="#ffd9c7"/></linearGradient>
+    <radialGradient id="body" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#c7915e"/><stop offset="1" stop-color="#8a5a33"/></radialGradient>
+    <radialGradient id="face" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#fff4e2"/><stop offset="1" stop-color="#f0d6b2"/></radialGradient>
+    <radialGradient id="iris" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ffb000"/></radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1020" cy="170" r="90" fill="#fff6cf"/>
+  <circle cx="1048" cy="152" r="80" fill="url(#bg)" opacity="0"/>
+  <!-- distant trees -->
+  <g fill="#b8b0ea" opacity=".7"><path d="M0 900 V700 L60 560 L120 700 L170 600 L240 720 L300 620 L360 740 V900Z"/><path d="M900 900 V720 L960 600 L1020 720 L1080 590 L1140 700 L1200 640 V900Z"/></g>
+  <!-- headline -->
+  <text x="70" y="200" font-family="system-ui, sans-serif" font-size="170" font-weight="800" fill="#5b3fd1">270°</text>
+  <text x="76" y="268" font-family="system-ui, sans-serif" font-size="42" font-weight="600" fill="#3b2a6e">Owls can turn their heads</text>
+  <text x="76" y="320" font-family="system-ui, sans-serif" font-size="42" font-weight="600" fill="#3b2a6e">up to 270 degrees</text>
+  <!-- branch -->
+  <path d="M380 770 C 560 740 820 760 1200 720 L1200 760 C 820 800 560 790 380 800Z" fill="#7a4d2a"/>
+  <path d="M1000 740 C 1040 700 1080 690 1110 700" fill="none" stroke="#7a4d2a" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="1110" cy="690" rx="40" ry="18" fill="#7fc97a" transform="rotate(-20 1110 690)"/>
+  <ellipse cx="460" cy="760" rx="36" ry="16" fill="#7fc97a" transform="rotate(20 460 760)"/>
+  <!-- rotation arc around head -->
+  <g transform="translate(740 400)">
+    <path d="M0 -205 A205 205 0 1 1 -205 0" fill="none" stroke="#5b3fd1" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 26"/>
+    <path d="M-205 -34 L-232 10 L-178 10Z" fill="#5b3fd1"/>
+  </g>
+  <!-- owl -->
+  <g transform="translate(740 520)">
+    <!-- body -->
+    <path d="M-150 -60 C -180 120 -120 250 0 260 C 120 250 180 120 150 -60Z" fill="url(#body)"/>
+    <path d="M-80 20 C -100 140 -60 220 0 226 C 60 220 100 140 80 20 C 40 0 -40 0 -80 20Z" fill="#f2dcbc"/>
+    <g fill="none" stroke="#b88b5a" stroke-width="5" stroke-linecap="round">
+      <path d="M-40 70 q10 10 20 0 M10 70 q10 10 20 0 M-55 120 q10 10 20 0 M-5 120 q10 10 20 0 M45 120 q-10 10 -20 0 M-30 170 q10 10 20 0 M15 170 q10 10 20 0"/>
+    </g>
+    <!-- wings -->
+    <path d="M-150 -40 C -200 60 -180 190 -110 230 C -120 150 -110 60 -90 0Z" fill="#7a4b28"/>
+    <path d="M150 -40 C 200 60 180 190 110 230 C 120 150 110 60 90 0Z" fill="#7a4b28"/>
+    <!-- feet -->
+    <g fill="#f2a33a"><ellipse cx="-66" cy="262" rx="11" ry="16"/><ellipse cx="-46" cy="266" rx="11" ry="16"/><ellipse cx="-26" cy="262" rx="11" ry="16"/><ellipse cx="26" cy="262" rx="11" ry="16"/><ellipse cx="46" cy="266" rx="11" ry="16"/><ellipse cx="66" cy="262" rx="11" ry="16"/></g>
+    <!-- head -->
+    <path d="M-160 -120 L-150 -250 L-90 -200 C -40 -220 40 -220 90 -200 L150 -250 L160 -120 C 170 -20 100 20 0 20 C -100 20 -170 -20 -160 -120Z" fill="#9b6a3e"/>
+    <circle cx="-62" cy="-110" r="72" fill="url(#face)"/>
+    <circle cx="62" cy="-110" r="72" fill="url(#face)"/>
+    <circle cx="-62" cy="-110" r="44" fill="url(#iris)"/><circle cx="62" cy="-110" r="44" fill="url(#iris)"/>
+    <circle cx="-62" cy="-108" r="24" fill="#1e1a2a"/><circle cx="62" cy="-108" r="24" fill="#1e1a2a"/>
+    <circle cx="-52" cy="-118" r="8" fill="#fff"/><circle cx="72" cy="-118" r="8" fill="#fff"/>
+    <path d="M-16 -70 L16 -70 L0 -30Z" fill="#f2a33a"/>
+  </g>
+</svg>
