@@ -2,7 +2,7 @@
 
 > allofus.one is a free social network for adults 18+, built in Denver, Colorado. The feed shows posts newest first by default, with no hidden ranking algorithm. Members get a personal page, free Brand pages for businesses, communities called Constellations, live chat Rooms, free video calls, a private LIFEboard for goals and habits, and an optional 3D world that also works in VR headsets, all on one account in the web browser.
 
-Last updated: 2026-12-18
+Last updated: 2026-12-20
 
 ## Key facts
 - Adults 18+ only. Sign-up asks for a date of birth, and every member does a one-time selfie age check that runs on their own device (the picture is not uploaded). Accounts flagged as under 18 are held until a person reviews them.
@@ -47,10 +47,12 @@ Last updated: 2026-12-18
 - https://allofus.one/community-rules/ · /terms/ · /privacy/ · /accessibility/ · /removal/ (report and removal)
 - https://allofus.one/agents/ : what automated tools may and may not do
 - https://allofus.one/feed.json : JSON Feed of guides and updates (read only)
+- https://allofus.one/feed.xml : the same list as an Atom feed (read only)
 - https://allofus.one/llms-full.txt : short answers and FAQ text from every guide
 
 ## Lantern Guides (each has a short answer, sources, a dated byline and FAQ)
 - [Lantern Guides](https://allofus.one/guides/): Plain guides to a social life you control: feeds, privacy, safety and your data, with every number sourced.
+- [Rec Room and Horizon Worlds alternatives: where to meet people in VR now](https://allofus.one/guides/rec-room-horizon-worlds-alternatives/) (2026-12-20)
 - [An adults-only social network: how age checks and reports work](https://allofus.one/guides/adults-only-social-network/) (2026-11-22)
 - [Chronological vs ranked feeds: what changes when no algorithm picks your posts](https://allofus.one/guides/chronological-feed-vs-algorithm/) (2026-11-22)
 - [How to download your social media data before you leave a platform](https://allofus.one/guides/download-your-social-media-data/) (2026-11-22)

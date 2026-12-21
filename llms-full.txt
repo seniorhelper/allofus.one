@@ -1,5 +1,19 @@
-# allofus.one: short answers and FAQs from every guide (updated 2026-12-18)
+# allofus.one: short answers and FAQs from every guide (updated 2026-12-20)
 Source of truth: https://allofus.one/ . Quote with a link and the date shown. Rules for automated tools: https://allofus.one/agents/
+
+## Rec Room and Horizon Worlds alternatives: where to meet people in VR now
+URL: https://allofus.one/guides/rec-room-horizon-worlds-alternatives/ | Updated 2026-12-20
+Short answer: Rec Room closed on June 1, 2026, and Meta moved Horizon Worlds to mobile. VRChat, Resonite, Spatial and Bigscreen are still running, each with a different focus. If you want something that opens from a link with no install, look for a browser-based (WebXR) space. Pick by what you did most: play, build, watch or talk.
+Q: Is Rec Room shut down for good?
+A: Yes. Rec Room announced on March 30, 2026 that it would close, and its servers went offline on June 1, 2026 at noon Pacific time. Logins, the rec.net website and Rec Room Studio services ended on that date.
+Q: Can I still use Horizon Worlds on a Quest headset?
+A: Meta said the Horizon Worlds app would be removed from Quest on June 15, 2026 and that Worlds would continue in the Meta Horizon mobile app. Android Central later reported that Meta's technology chief said existing worlds would stay playable in VR while new worlds are mobile only. Check Meta's current notice for your headset.
+Q: Is there a social VR space that works in a browser?
+A: Yes. Some spaces use WebXR, which lets a web page run in VR. Spatial lists a web browser version, and the allofus.one 3D world opens in any modern browser and in the Meta Quest browser. You open a link and there is nothing to install.
+Q: Do I need a headset for social VR?
+A: Not always. VRChat has a desktop mode, Spatial runs in a web browser and on phones, and the allofus.one world runs on a phone, tablet or laptop. A headset adds the feeling of being there, but it is optional on these.
+Q: Is the allofus.one world a replacement for Rec Room?
+A: No. Rec Room was a place to play and build games. The allofus.one world is a place to walk, meet, talk and build a home, tied to a social network for adults 18 and older. It is small and new.
 
 ## An adults-only social network: how age checks and reports work
 URL: https://allofus.one/guides/adults-only-social-network/ | Updated 2026-11-22

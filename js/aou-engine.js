@@ -1449,11 +1449,12 @@ export class WVM {
     this.moving = mv.lengthSq() > 0.001;
     if (this.moving) {
       const yaw = this.yaw;
-      const fwd = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw));
-      const right = new THREE.Vector3(-fwd.z, 0, fwd.x);
+      /* three reused vectors: walking used to allocate three new ones every frame, which feeds garbage-collection hitches in a headset */
+      const fwd = (this._wf || (this._wf = new THREE.Vector3())).set(-Math.sin(yaw), 0, -Math.cos(yaw));
+      const right = (this._wr || (this._wr = new THREE.Vector3())).set(-fwd.z, 0, fwd.x);
       const step = fwd.multiplyScalar(mv.y).add(right.multiplyScalar(mv.x)).multiplyScalar(speed * dt);
       const nx = p.position.x + step.x, nz = p.position.z + step.z;
-      const before = p.position.clone();
+      const before = (this._wb || (this._wb = new THREE.Vector3())).copy(p.position);
       if (!this._blocked(nx, nz)) { p.position.x = nx; p.position.z = nz; this._slideT = 0; }
       else { let done = false; const sgn = this._slideS || 1; this._slideT = (this._slideT || 0) + dt;
         for (const ang of [0.4, 0.8, 1.2, 1.5]) { for (const s of [sgn, -sgn]) { const c = Math.cos(ang * s), sn = Math.sin(ang * s), k = Math.max(0.6, Math.cos(ang)); const sx = (step.x * c - step.z * sn) * k, sz = (step.x * sn + step.z * c) * k; if (!this._blocked(p.position.x + sx, p.position.z + sz)) { p.position.x += sx; p.position.z += sz; this._slideS = s; done = true; break; } } if (done) break; }

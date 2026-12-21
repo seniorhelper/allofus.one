@@ -12,6 +12,22 @@
  ],
  "items": [
   {
+   "id": "https://allofus.one/updates/#2026-12-20",
+   "url": "https://allofus.one/updates/#2026-12-20",
+   "title": "Update: a safety lockdown, smoother walking in VR and a social VR guide",
+   "summary": "Brand page HTML blocks and links now pass a stricter safety filter, walking in the 3D world makes less work for a headset, and a new Lantern Guide covers where to meet people in VR after Rec Room closed.",
+   "date_published": "2026-12-20T00:00:00-07:00",
+   "content_text": "Brand page HTML blocks and links now pass a stricter safety filter, walking in the 3D world makes less work for a headset, and a new Lantern Guide covers where to meet people in VR after Rec Room closed."
+  },
+  {
+   "id": "https://allofus.one/guides/rec-room-horizon-worlds-alternatives/",
+   "url": "https://allofus.one/guides/rec-room-horizon-worlds-alternatives/",
+   "title": "Rec Room and Horizon Worlds alternatives: where to meet people in VR now",
+   "summary": "Rec Room closed on June 1, 2026 and Horizon Worlds moved to mobile. Compare the social VR options left, including ones that open in a browser.",
+   "date_published": "2026-12-20T00:00:00-07:00",
+   "content_text": "Rec Room closed on June 1, 2026, and Meta moved Horizon Worlds to mobile. VRChat, Resonite, Spatial and Bigscreen are still running, each with a different focus. If you want something that opens from a link with no install, look for a browser-based (WebXR) space. Pick by what you did most: play, build, watch or talk."
+  },
+  {
    "id": "https://allofus.one/updates/#2026-12-18",
    "url": "https://allofus.one/updates/#2026-12-18",
    "title": "Update: install the app, Meet the Makers and your feed recipe",
