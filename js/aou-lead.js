@@ -1,5 +1,5 @@
 /* allofus.one · business lead forms -> Lead Net (our own lead server, clients.eyetoad.com).
-   The server saves the lead first, then emails the alert. Replaces the retired FormSubmit service (Nov 2026).
+   The server saves the lead first, then emails the alert. Replaces the retired our lead server service (Nov 2026).
    Guards: honeypot _honey (a filled one is dropped silently), at least 3 seconds after the form was shown,
    one retry on a network blip. Success only when the server answers HTTP ok with JSON { ok: true }. */
 const LEAD = 'https://clients.eyetoad.com/lead/send.php';
